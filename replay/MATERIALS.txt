@@ -1,0 +1,101 @@
+Reconstructing the paired evaluation
+===================================
+
+An offline reader can run python materials.py (Python 3.10+, no weights or
+network). It checks the order, overlap keys, 246 x 16 prompts, paired mapping
+indices, year/title probes and target labels against two SHA-256 digests of the
+original frozen JSONL packets. To inspect without saving:
+
+    import materials
+    prompts, labels = materials.verify()
+    print(prompts[1272])
+    print(labels[1272])
+
+No benchmark paragraphs are embedded. All indices are zero-based. The 2Wiki
+release questions come from train.json and dev.json of voidful/2WikiMultihopQA
+(Hugging Face snapshot and file hashes in material_spec.json). The _id field
+is source_id. Benchmark split is not the experimental assignment. The selection
+below describes the study's own history, not the models' pretraining data.
+
+How to read source_ledger.csv
+-----------------------------
+Before selecting this evaluation, the local screen removed IDs and title/entity
+keys in the accessible project history and an earlier source pool. The screen
+required two films with explicit, distinct release years and a validated
+candidate/question/year crossing. Eligible items were traversed in ascending
+SHA-256 order of the UTF-8 string "NCA-scale-material-20261218-01:<source_id>"
+(no angle brackets). If two records shared an entity or page key, the later
+record was skipped. The ledger starts at the resulting 481 records. Column
+order_index runs from 0 to 480. Title keys are SHA-256 digests of the
+normalized entities and page keys, not unique identifiers of all real films.
+See norm() and verify() in materials.py for the two normalization steps.
+The private project history is not distributed. The ledger permits checking
+the retained pool, the later split and the mapping to the results. It does
+not prove that the upstream history scan was exhaustive.
+
+The first 32 groups were for development and the next 128 for the 9B fit.
+The Qwen4 fit used the first 32 of these 128, and its development sample the
+first four of the 32 development groups. The inherited 2B fit predates this
+split: material_spec.json provides the paired candidate-name keys for its
+20 source groups. These permit an entity-overlap check, not recovery of
+benchmark IDs for that historical fit.
+
+The 321 remaining groups were rescreened in order before inference. Exclusions
+were checked in this order: prior ID, overlapping entity/page, changed source
+material, and failed year/operator/candidate validation. All five exclusions
+were coded ambiguous_material. The historical direction parser searched the
+whole question for earlier and later cues, including "last". In these five
+cases a film title containing "Last" triggered both direction tests in at
+least one version. This is a property of the filter, not evidence of an
+incorrect benchmark answer. These exclusions have not been reversed.
+Take the first 246 eligible sources in order; gid indexes this sequence. A
+blank gid means that the group is not in the 246. The other 70 eligible
+records were not evaluated here. The benchmark partitions of the 246 are
+train (241), dev (5). Qwen4 reused all 246 film pairs. Only gids 0-127 have
+the short-generation extension. Do not add these counts as independent data.
+
+Rendering
+---------
+Each evaluated source supplies two ordered question titles, two candidate
+spellings, two comparison operators (original, reversed), two ordered
+evidence titles and the original pair of years. Title spellings are kept
+separate because capitalization may differ. Both year assignments are
+tested. A candidate is supported if its assigned year is the smaller
+(first/earlier) or larger (more recently) of the two. The label follows the
+supplied facts, even for the switched assignment. See VERIFY, FACT, YEAR,
+TITLE and render() in materials.py for literal prompts and paired row order.
+For each mapping the eight prompts are sorted using the same salted digest
+on the entire question prompt. For the non-target tasks, use the candidate
+with the smaller salted title digest and the original question and years.
+
+Both models use the same verification user message. With the corresponding
+checkpoint tokenizer, Gemma renders a user message followed by an assistant
+message "Decision:" with continue_final_message=True. Qwen4 renders the
+user message with add_generation_prompt=True and reasoning_effort="off",
+then appends the encoding of "Decision:" with add_special_tokens=False.
+The measured position is the final token of that prefill. The reconstruction
+checks text and evaluation labels, not checkpoint tokenization, weights,
+SAE activations, document rights or model inference.
+
+Reproducing the tables
+----------------------
+Use python replay.py to check the file manifest before the statistical replay.
+gemma_trials.csv records the unedited arm and both coefficient signs. Its
+random_positive, hp_r0 and raw_r0 fields identify the positive edit in the
+first random direction used for Table 3. For example, rid 2296 (9B, mapping B)
+is the only 9B correction under that arm. This arm is not the eight-draw mean.
+The stored margins here and in tie_transitions.csv are always raw A minus B
+orientation, for both high-precision (hp) and native (raw) projections. Multiply
+by -1 for mapping B to obtain support-oriented values. Empty generated codes
+are invalid. A native tie is an exact zero native margin, not a tolerance.
+tie_transitions.csv lists every 2B positive-versus-baseline code change. No
+ties are deleted or recoded. The original generated code is the endpoint.
+
+gemma_primary.csv gives the original four two-sided paired tests, raw and Holm
+probabilities, and Bonferroni t limits. The latter are the decision rule.
+baseline_by_source.csv gives separate positive and negative displacements
+from the unedited arm and their half-difference by source, configuration,
+mapping, label and projection. baseline_summary.csv contains the 32
+retrospective means and descriptive 95% source intervals for these two
+displacements. Splus and Sminus identify the two candidate classes, not edit
+signs. These supplementary contrasts are not new confirmatory endpoints.

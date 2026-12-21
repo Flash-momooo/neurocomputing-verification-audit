@@ -1,0 +1,5766 @@
+{
+  "test": [
+    {
+      "source_id": "ecd0e488090e11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "The Secret Of The Whistler",
+        "I Am An Esp"
+      ],
+      "candidates": [
+        "I Am An Esp",
+        "The Secret Of The Whistler"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "The Secret of the Whistler",
+        "I Am an ESP"
+      ],
+      "years": [
+        1946,
+        1985
+      ]
+    },
+    {
+      "source_id": "229acf3a084e11ebbd56ac1f6bf848b6",
+      "question_titles": [
+        "Let'S Go Places",
+        "Wizard'S Way"
+      ],
+      "candidates": [
+        "Let'S Go Places",
+        "Wizard'S Way"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Let's Go Places",
+        "Wizard's Way"
+      ],
+      "years": [
+        1930,
+        2013
+      ]
+    },
+    {
+      "source_id": "647ffd36096a11ebbdafac1f6bf848b6",
+      "question_titles": [
+        "There Is A Man In Our House",
+        "Hum Saath-Saath Hain"
+      ],
+      "candidates": [
+        "There Is A Man In Our House",
+        "Hum Saath-Saath Hain"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "There is a Man in our House",
+        "Hum Saath-Saath Hain"
+      ],
+      "years": [
+        1961,
+        1999
+      ]
+    },
+    {
+      "source_id": "9d332b31098011ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Priyam",
+        "Kaagaz Ki Nao"
+      ],
+      "candidates": [
+        "Kaagaz Ki Nao",
+        "Priyam"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Priyam",
+        "Kaagaz Ki Nao"
+      ],
+      "years": [
+        2000,
+        1975
+      ]
+    },
+    {
+      "source_id": "f95f601f093e11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Turtle: The Incredible Journey",
+        "Neutrality (Film)"
+      ],
+      "candidates": [
+        "Turtle: The Incredible Journey",
+        "Neutrality (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Turtle: The Incredible Journey",
+        "Neutrality (film)"
+      ],
+      "years": [
+        2009,
+        1949
+      ]
+    },
+    {
+      "source_id": "1ddea973089811ebbd77ac1f6bf848b6",
+      "question_titles": [
+        "Heroes Two",
+        "Blind Adventure"
+      ],
+      "candidates": [
+        "Heroes Two",
+        "Blind Adventure"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Heroes Two",
+        "Blind Adventure"
+      ],
+      "years": [
+        1974,
+        1933
+      ]
+    },
+    {
+      "source_id": "cbb934da085211ebbd58ac1f6bf848b6",
+      "question_titles": [
+        "Radio On",
+        "Mcdull, The Alumni"
+      ],
+      "candidates": [
+        "Radio On",
+        "Mcdull, The Alumni"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Radio On",
+        "McDull, the Alumni"
+      ],
+      "years": [
+        1979,
+        2006
+      ]
+    },
+    {
+      "source_id": "42082493090b11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Border War: The Battle Over Illegal Immigration",
+        "Diamond Frontier"
+      ],
+      "candidates": [
+        "Diamond Frontier",
+        "Border War: The Battle Over Illegal Immigration"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Border War: The Battle Over Illegal Immigration",
+        "Diamond Frontier"
+      ],
+      "years": [
+        2006,
+        1940
+      ]
+    },
+    {
+      "source_id": "df31a926093011ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Disney Shot Kennedy",
+        "Room 666"
+      ],
+      "candidates": [
+        "Disney Shot Kennedy",
+        "Room 666"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Room 666",
+        "Disney Shot Kennedy"
+      ],
+      "years": [
+        1982,
+        2010
+      ]
+    },
+    {
+      "source_id": "22d46a58093611ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Eating (Film)",
+        "Two Knights From Brooklyn"
+      ],
+      "candidates": [
+        "Two Knights From Brooklyn",
+        "Eating (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Eating (film)",
+        "Two Knights from Brooklyn"
+      ],
+      "years": [
+        1990,
+        1949
+      ]
+    },
+    {
+      "source_id": "cf18cd02086711ebbd5eac1f6bf848b6",
+      "question_titles": [
+        "Meet The Hollowheads",
+        "Commercials: Unplugged"
+      ],
+      "candidates": [
+        "Meet The Hollowheads",
+        "Commercials: Unplugged"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Meet the Hollowheads",
+        "Commercials: Unplugged"
+      ],
+      "years": [
+        1989,
+        2014
+      ]
+    },
+    {
+      "source_id": "e2549bf3089f11ebbd78ac1f6bf848b6",
+      "question_titles": [
+        "Dynamite Chicken",
+        "What The Day Owes The Night (Film)"
+      ],
+      "candidates": [
+        "Dynamite Chicken",
+        "What The Day Owes The Night (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Dynamite Chicken",
+        "What the Day Owes the Night (film)"
+      ],
+      "years": [
+        1971,
+        2012
+      ]
+    },
+    {
+      "source_id": "1fbf4dd7091811ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Jungle Child (film)",
+        "B.S. I Love You"
+      ],
+      "candidates": [
+        "B.S. I Love You",
+        "Jungle Child (film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "B.S. I Love You",
+        "Jungle Child (film)"
+      ],
+      "years": [
+        1971,
+        2011
+      ]
+    },
+    {
+      "source_id": "875d768f089e11ebbd78ac1f6bf848b6",
+      "question_titles": [
+        "Secret Of The Incas",
+        "Winter People"
+      ],
+      "candidates": [
+        "Secret Of The Incas",
+        "Winter People"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Secret of the Incas",
+        "Winter People"
+      ],
+      "years": [
+        1954,
+        1989
+      ]
+    },
+    {
+      "source_id": "e0a2de30097c11ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Big Bad Mama",
+        "Yahaluvo"
+      ],
+      "candidates": [
+        "Big Bad Mama",
+        "Yahaluvo"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Yahaluvo",
+        "Big Bad Mama"
+      ],
+      "years": [
+        2007,
+        1974
+      ]
+    },
+    {
+      "source_id": "a72d9e51096611ebbdafac1f6bf848b6",
+      "question_titles": [
+        "Bite The Dust (Film)",
+        "The Yellow Foal"
+      ],
+      "candidates": [
+        "The Yellow Foal",
+        "Bite The Dust (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Bite the Dust (film)",
+        "The Yellow Foal"
+      ],
+      "years": [
+        2013,
+        1913
+      ]
+    },
+    {
+      "source_id": "ad63e4a508f911ebbdaaac1f6bf848b6",
+      "question_titles": [
+        "Sequel To The Diamond From The Sky",
+        "Gravitation (Film)"
+      ],
+      "candidates": [
+        "Sequel To The Diamond From The Sky",
+        "Gravitation (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Sequel to the Diamond from the Sky",
+        "Gravitation (film)"
+      ],
+      "years": [
+        1916,
+        1968
+      ]
+    },
+    {
+      "source_id": "9b653477093111ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Wonderful Lies Of Nina Petrovna",
+        "The Third Woman"
+      ],
+      "candidates": [
+        "The Third Woman",
+        "The Wonderful Lies Of Nina Petrovna"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "The Wonderful Lies of Nina Petrovna",
+        "The Third Woman"
+      ],
+      "years": [
+        1929,
+        1997
+      ]
+    },
+    {
+      "source_id": "58f4b377093a11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Thirteenth Man",
+        "Sheitan (Film)"
+      ],
+      "candidates": [
+        "The Thirteenth Man",
+        "Sheitan (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Thirteenth Man",
+        "Sheitan (film)"
+      ],
+      "years": [
+        1917,
+        2006
+      ]
+    },
+    {
+      "source_id": "61db8943086111ebbd5dac1f6bf848b6",
+      "question_titles": [
+        "Ciguli Miguli",
+        "And Then We Danced"
+      ],
+      "candidates": [
+        "Ciguli Miguli",
+        "And Then We Danced"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Ciguli Miguli",
+        "And Then We Danced"
+      ],
+      "years": [
+        1952,
+        2019
+      ]
+    },
+    {
+      "source_id": "74efcc75090c11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "The Guernsey Literary And Potato Peel Pie Society (Film)",
+        "The Little Grey Mouse"
+      ],
+      "candidates": [
+        "The Little Grey Mouse",
+        "The Guernsey Literary And Potato Peel Pie Society (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Guernsey Literary and Potato Peel Pie Society (film)",
+        "The Little Grey Mouse"
+      ],
+      "years": [
+        2018,
+        1920
+      ]
+    },
+    {
+      "source_id": "410fc3c9090511ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Extreme Movie",
+        "The Vanishing Outpost"
+      ],
+      "candidates": [
+        "The Vanishing Outpost",
+        "Extreme Movie"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Extreme Movie",
+        "The Vanishing Outpost"
+      ],
+      "years": [
+        2008,
+        1951
+      ]
+    },
+    {
+      "source_id": "7db08ea4091211ebbdadac1f6bf848b6",
+      "question_titles": [
+        "No Retreat, No Surrender 2",
+        "Thomas & Friends: King Of The Railway"
+      ],
+      "candidates": [
+        "No Retreat, No Surrender 2",
+        "Thomas & Friends: King Of The Railway"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "No Retreat, No Surrender 2",
+        "Thomas & Friends: King of the Railway"
+      ],
+      "years": [
+        1987,
+        2013
+      ]
+    },
+    {
+      "source_id": "b7e4280a091a11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Three Girls from Rome",
+        "Little Fish, Strange Pond"
+      ],
+      "candidates": [
+        "Little Fish, Strange Pond",
+        "Three Girls from Rome"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Little Fish, Strange Pond",
+        "Three Girls from Rome"
+      ],
+      "years": [
+        2009,
+        1952
+      ]
+    },
+    {
+      "source_id": "2a7a56d4093211ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Parachute Nurse",
+        "The Conviction"
+      ],
+      "candidates": [
+        "Parachute Nurse",
+        "The Conviction"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Parachute Nurse",
+        "The Conviction"
+      ],
+      "years": [
+        1942,
+        1991
+      ]
+    },
+    {
+      "source_id": "440665db087611ebbd67ac1f6bf848b6",
+      "question_titles": [
+        "The Adventures Of Antar And Abla",
+        "Bridegroom (Film)"
+      ],
+      "candidates": [
+        "The Adventures Of Antar And Abla",
+        "Bridegroom (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Adventures of Antar and Abla",
+        "Bridegroom (film)"
+      ],
+      "years": [
+        1948,
+        2013
+      ]
+    },
+    {
+      "source_id": "5b2491a3092b11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Your Highness",
+        "The Sagebrush Troubadour"
+      ],
+      "candidates": [
+        "The Sagebrush Troubadour",
+        "Your Highness"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Your Highness",
+        "The Sagebrush Troubadour"
+      ],
+      "years": [
+        2011,
+        1935
+      ]
+    },
+    {
+      "source_id": "35bdbcf408b611ebbd88ac1f6bf848b6",
+      "question_titles": [
+        "No More Orchids",
+        "Afonya"
+      ],
+      "candidates": [
+        "No More Orchids",
+        "Afonya"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "No More Orchids",
+        "Afonya"
+      ],
+      "years": [
+        1932,
+        1975
+      ]
+    },
+    {
+      "source_id": "2395494c090911ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Amityville Ii: The Possession",
+        "These Amazing Shadows"
+      ],
+      "candidates": [
+        "These Amazing Shadows",
+        "Amityville Ii: The Possession"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Amityville II: The Possession",
+        "These Amazing Shadows"
+      ],
+      "years": [
+        1982,
+        2011
+      ]
+    },
+    {
+      "source_id": "087fccb9085d11ebbd5cac1f6bf848b6",
+      "question_titles": [
+        "Great Guy",
+        "Breadcrumb Trail (Film)"
+      ],
+      "candidates": [
+        "Great Guy",
+        "Breadcrumb Trail (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Great Guy",
+        "Breadcrumb Trail (film)"
+      ],
+      "years": [
+        1936,
+        2014
+      ]
+    },
+    {
+      "source_id": "e6d623f3093111ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Overeater",
+        "Young Dr. Kildare"
+      ],
+      "candidates": [
+        "Young Dr. Kildare",
+        "The Overeater"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Overeater",
+        "Young Dr. Kildare"
+      ],
+      "years": [
+        2003,
+        1938
+      ]
+    },
+    {
+      "source_id": "0478824e098011ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "The Pearl Maker Of Madrid",
+        "Adam, Eve And Datsa"
+      ],
+      "candidates": [
+        "The Pearl Maker Of Madrid",
+        "Adam, Eve And Datsa"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Pearl Maker of Madrid",
+        "Adam, Eve and Datsa"
+      ],
+      "years": [
+        1921,
+        2011
+      ]
+    },
+    {
+      "source_id": "4e537e5b091211ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Deathrow Gameshow",
+        "Beware (Film)"
+      ],
+      "candidates": [
+        "Deathrow Gameshow",
+        "Beware (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Deathrow Gameshow",
+        "Beware (film)"
+      ],
+      "years": [
+        1987,
+        1946
+      ]
+    },
+    {
+      "source_id": "a94e086b08fa11ebbdacac1f6bf848b6",
+      "question_titles": [
+        "Land Of The Minotaur",
+        "Love Story 2050"
+      ],
+      "candidates": [
+        "Land Of The Minotaur",
+        "Love Story 2050"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Land of the Minotaur",
+        "Love Story 2050"
+      ],
+      "years": [
+        1976,
+        2008
+      ]
+    },
+    {
+      "source_id": "7cd8b988097c11ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "The Sentimental Lady",
+        "Congo Crossing"
+      ],
+      "candidates": [
+        "The Sentimental Lady",
+        "Congo Crossing"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Sentimental Lady",
+        "Congo Crossing"
+      ],
+      "years": [
+        1915,
+        1956
+      ]
+    },
+    {
+      "source_id": "c07add7f094f11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Thirteen Conversations About One Thing",
+        "The Fatal Wedding"
+      ],
+      "candidates": [
+        "The Fatal Wedding",
+        "Thirteen Conversations About One Thing"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Thirteen Conversations About One Thing",
+        "The Fatal Wedding"
+      ],
+      "years": [
+        2001,
+        1911
+      ]
+    },
+    {
+      "source_id": "de8c83b6085b11ebbd5cac1f6bf848b6",
+      "question_titles": [
+        "And Then There Was Light",
+        "Punk Jews"
+      ],
+      "candidates": [
+        "And Then There Was Light",
+        "Punk Jews"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "And Then There Was Light",
+        "Punk Jews"
+      ],
+      "years": [
+        1989,
+        2012
+      ]
+    },
+    {
+      "source_id": "d113b9e708a311ebbd7cac1f6bf848b6",
+      "question_titles": [
+        "Wyoming Outlaw",
+        "La Ch\u00e8vre"
+      ],
+      "candidates": [
+        "Wyoming Outlaw",
+        "La Ch\u00e8vre"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Wyoming Outlaw",
+        "La Ch\u00e8vre"
+      ],
+      "years": [
+        1939,
+        1981
+      ]
+    },
+    {
+      "source_id": "95fd00bf097811ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Armor Hero Captor King",
+        "Madre Alegr\u00eda"
+      ],
+      "candidates": [
+        "Madre Alegr\u00eda",
+        "Armor Hero Captor King"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Madre Alegr\u00eda",
+        "Armor Hero Captor King"
+      ],
+      "years": [
+        1950,
+        2016
+      ]
+    },
+    {
+      "source_id": "9f0a7799088811ebbd6eac1f6bf848b6",
+      "question_titles": [
+        "The Air Of Paris",
+        "Fender Bender (Film)"
+      ],
+      "candidates": [
+        "The Air Of Paris",
+        "Fender Bender (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Air of Paris",
+        "Fender Bender (film)"
+      ],
+      "years": [
+        1954,
+        2016
+      ]
+    },
+    {
+      "source_id": "ee0e70c5095a11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Hollywood Cavalcade",
+        "Magical Universe"
+      ],
+      "candidates": [
+        "Hollywood Cavalcade",
+        "Magical Universe"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Hollywood Cavalcade",
+        "Magical Universe"
+      ],
+      "years": [
+        1939,
+        2014
+      ]
+    },
+    {
+      "source_id": "2d9fb5af093a11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Vilayati Babu",
+        "The Judgement Book"
+      ],
+      "candidates": [
+        "The Judgement Book",
+        "Vilayati Babu"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Vilayati Babu",
+        "The Judgement Book"
+      ],
+      "years": [
+        1981,
+        1935
+      ]
+    },
+    {
+      "source_id": "2c2f820008b111ebbd85ac1f6bf848b6",
+      "question_titles": [
+        "Mikoe Bappa Baey Baey",
+        "Mere Sartaj"
+      ],
+      "candidates": [
+        "Mere Sartaj",
+        "Mikoe Bappa Baey Baey"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Mikoe Bappa Baey Baey",
+        "Mere Sartaj"
+      ],
+      "years": [
+        2015,
+        1975
+      ]
+    },
+    {
+      "source_id": "d493faec088d11ebbd70ac1f6bf848b6",
+      "question_titles": [
+        "Fanfan La Tulipe",
+        "Maang Bharo Sajana"
+      ],
+      "candidates": [
+        "Fanfan La Tulipe",
+        "Maang Bharo Sajana"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Fanfan la Tulipe",
+        "Maang Bharo Sajana"
+      ],
+      "years": [
+        1952,
+        1980
+      ]
+    },
+    {
+      "source_id": "3bd49048095211ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Cast A Dark Shadow",
+        "Samastha Keralam Po"
+      ],
+      "candidates": [
+        "Cast A Dark Shadow",
+        "Samastha Keralam Po"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Cast a Dark Shadow",
+        "Samastha Keralam PO"
+      ],
+      "years": [
+        1955,
+        2009
+      ]
+    },
+    {
+      "source_id": "64c0476008f411ebbdaaac1f6bf848b6",
+      "question_titles": [
+        "The Wife Of Monte Cristo",
+        "Sgt. Bilko"
+      ],
+      "candidates": [
+        "The Wife Of Monte Cristo",
+        "Sgt. Bilko"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Wife of Monte Cristo",
+        "Sgt. Bilko"
+      ],
+      "years": [
+        1946,
+        1996
+      ]
+    },
+    {
+      "source_id": "caa6ff9108ba11ebbd88ac1f6bf848b6",
+      "question_titles": [
+        "Track 29",
+        "Piet\u00e0 (Film)"
+      ],
+      "candidates": [
+        "Track 29",
+        "Piet\u00e0 (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Track 29",
+        "Piet\u00e0 (film)"
+      ],
+      "years": [
+        1988,
+        2012
+      ]
+    },
+    {
+      "source_id": "555aeee708b211ebbd85ac1f6bf848b6",
+      "question_titles": [
+        "Code Name: Emerald",
+        "Hans Trutz In The Land Of Plenty"
+      ],
+      "candidates": [
+        "Hans Trutz In The Land Of Plenty",
+        "Code Name: Emerald"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Code Name: Emerald",
+        "Hans Trutz in the Land of Plenty"
+      ],
+      "years": [
+        1985,
+        1917
+      ]
+    },
+    {
+      "source_id": "3cbf5cee096311ebbdafac1f6bf848b6",
+      "question_titles": [
+        "Cliffs Of Freedom",
+        "The Girl With The Whip"
+      ],
+      "candidates": [
+        "The Girl With The Whip",
+        "Cliffs Of Freedom"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Cliffs of Freedom",
+        "The Girl with the Whip"
+      ],
+      "years": [
+        2019,
+        1929
+      ]
+    },
+    {
+      "source_id": "9cd46ed4097311ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Den Gr\u00f8nne Heisen",
+        "Open Graves"
+      ],
+      "candidates": [
+        "Open Graves",
+        "Den Gr\u00f8nne Heisen"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Den gr\u00f8nne heisen",
+        "Open Graves"
+      ],
+      "years": [
+        1981,
+        2009
+      ]
+    },
+    {
+      "source_id": "d7236466092b11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Cello (Film)",
+        "Never Back Losers"
+      ],
+      "candidates": [
+        "Never Back Losers",
+        "Cello (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Cello (film)",
+        "Never Back Losers"
+      ],
+      "years": [
+        2005,
+        1961
+      ]
+    },
+    {
+      "source_id": "edb16a53094111ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Deadma Walking",
+        "Hearts Adrift"
+      ],
+      "candidates": [
+        "Hearts Adrift",
+        "Deadma Walking"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Deadma Walking",
+        "Hearts Adrift"
+      ],
+      "years": [
+        2017,
+        1914
+      ]
+    },
+    {
+      "source_id": "a31489af085711ebbd5aac1f6bf848b6",
+      "question_titles": [
+        "Captain Horatio Hornblower",
+        "Junga (Film)"
+      ],
+      "candidates": [
+        "Captain Horatio Hornblower",
+        "Junga (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Captain Horatio Hornblower",
+        "Junga (film)"
+      ],
+      "years": [
+        1951,
+        2018
+      ]
+    },
+    {
+      "source_id": "5cefd79608a211ebbd7aac1f6bf848b6",
+      "question_titles": [
+        "Deadly Little Christmas",
+        "The Monster Squad"
+      ],
+      "candidates": [
+        "Deadly Little Christmas",
+        "The Monster Squad"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Deadly Little Christmas",
+        "The Monster Squad"
+      ],
+      "years": [
+        2009,
+        1987
+      ]
+    },
+    {
+      "source_id": "4bb36165096511ebbdafac1f6bf848b6",
+      "question_titles": [
+        "Jeete Hain Shaan Se",
+        "Lujuria Tropical"
+      ],
+      "candidates": [
+        "Lujuria Tropical",
+        "Jeete Hain Shaan Se"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Jeete Hain Shaan Se",
+        "Lujuria tropical"
+      ],
+      "years": [
+        1988,
+        1962
+      ]
+    },
+    {
+      "source_id": "2edcdd54090111ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Rare Exports: A Christmas Tale",
+        "The Jazz Cinderella"
+      ],
+      "candidates": [
+        "The Jazz Cinderella",
+        "Rare Exports: A Christmas Tale"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Rare Exports: A Christmas Tale",
+        "The Jazz Cinderella"
+      ],
+      "years": [
+        2010,
+        1930
+      ]
+    },
+    {
+      "source_id": "cfb1e957094311ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Wagon Tracks",
+        "Dum Maaro Dum (Film)"
+      ],
+      "candidates": [
+        "Wagon Tracks",
+        "Dum Maaro Dum (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Wagon Tracks",
+        "Dum Maaro Dum (film)"
+      ],
+      "years": [
+        1919,
+        2011
+      ]
+    },
+    {
+      "source_id": "557a5e4f096211ebbdafac1f6bf848b6",
+      "question_titles": [
+        "Mad Hot Ballroom",
+        "I Morti Non Pagano Tasse"
+      ],
+      "candidates": [
+        "Mad Hot Ballroom",
+        "I Morti Non Pagano Tasse"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Mad Hot Ballroom",
+        "I morti non pagano tasse"
+      ],
+      "years": [
+        2005,
+        1952
+      ]
+    },
+    {
+      "source_id": "14a31d38095611ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Good Day For A Hanging",
+        "The Mad Whirl"
+      ],
+      "candidates": [
+        "Good Day For A Hanging",
+        "The Mad Whirl"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Good Day for a Hanging",
+        "The Mad Whirl"
+      ],
+      "years": [
+        1959,
+        1925
+      ]
+    },
+    {
+      "source_id": "af4030f2090b11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Monument Ave.",
+        "Swordsman Of Siena"
+      ],
+      "candidates": [
+        "Swordsman Of Siena",
+        "Monument Ave."
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Monument Ave.",
+        "Swordsman of Siena"
+      ],
+      "years": [
+        1998,
+        1962
+      ]
+    },
+    {
+      "source_id": "7d617a6a097f11ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Accidents to the Taxes!!",
+        "Sunken Silver"
+      ],
+      "candidates": [
+        "Sunken Silver",
+        "Accidents to the Taxes!!"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Sunken Silver",
+        "Accidents to the Taxes!!"
+      ],
+      "years": [
+        1925,
+        1951
+      ]
+    },
+    {
+      "source_id": "6af2b16d08c311ebbd8dac1f6bf848b6",
+      "question_titles": [
+        "From The Terrace",
+        "Twisted Nightmare"
+      ],
+      "candidates": [
+        "From The Terrace",
+        "Twisted Nightmare"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "From the Terrace",
+        "Twisted Nightmare"
+      ],
+      "years": [
+        1960,
+        1987
+      ]
+    },
+    {
+      "source_id": "f8f08e2808a311ebbd7cac1f6bf848b6",
+      "question_titles": [
+        "The Woman From Till 12",
+        "All Monsters Attack"
+      ],
+      "candidates": [
+        "The Woman From Till 12",
+        "All Monsters Attack"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Woman from Till 12",
+        "All Monsters Attack"
+      ],
+      "years": [
+        1928,
+        1969
+      ]
+    },
+    {
+      "source_id": "2a99ed52094211ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Viscount Of Monte Cristo",
+        "Wiener Takes All: A Dogumentary"
+      ],
+      "candidates": [
+        "The Viscount Of Monte Cristo",
+        "Wiener Takes All: A Dogumentary"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Viscount of Monte Cristo",
+        "Wiener Takes All: A Dogumentary"
+      ],
+      "years": [
+        1954,
+        2007
+      ]
+    },
+    {
+      "source_id": "eafe82d808fe11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Swing In The Saddle",
+        "Sethu (Film)"
+      ],
+      "candidates": [
+        "Swing In The Saddle",
+        "Sethu (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Swing in the Saddle",
+        "Sethu (film)"
+      ],
+      "years": [
+        1944,
+        1999
+      ]
+    },
+    {
+      "source_id": "3b2db908093011ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Street Days",
+        "Bullet For A Badman"
+      ],
+      "candidates": [
+        "Street Days",
+        "Bullet For A Badman"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Street Days",
+        "Bullet for a Badman"
+      ],
+      "years": [
+        2010,
+        1964
+      ]
+    },
+    {
+      "source_id": "b67ea515084911ebbd55ac1f6bf848b6",
+      "question_titles": [
+        "The Case Of The Curious Bride",
+        "Thenali"
+      ],
+      "candidates": [
+        "The Case Of The Curious Bride",
+        "Thenali"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Case of the Curious Bride",
+        "Thenali"
+      ],
+      "years": [
+        1935,
+        2000
+      ]
+    },
+    {
+      "source_id": "3ec72dc9090611ebbdadac1f6bf848b6",
+      "question_titles": [
+        "American Boyfriends",
+        "La Forteresse (Film)"
+      ],
+      "candidates": [
+        "American Boyfriends",
+        "La Forteresse (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "American Boyfriends",
+        "La Forteresse (film)"
+      ],
+      "years": [
+        1989,
+        1947
+      ]
+    },
+    {
+      "source_id": "49ead64c095f11ebbdafac1f6bf848b6",
+      "question_titles": [
+        "Juwanna Mann",
+        "Los Irrompibles"
+      ],
+      "candidates": [
+        "Los Irrompibles",
+        "Juwanna Mann"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Juwanna Mann",
+        "Los Irrompibles"
+      ],
+      "years": [
+        2002,
+        1975
+      ]
+    },
+    {
+      "source_id": "5ab045fa088311ebbd6dac1f6bf848b6",
+      "question_titles": [
+        "The Guy Who Came Back",
+        "Ice Cream, I Scream"
+      ],
+      "candidates": [
+        "The Guy Who Came Back",
+        "Ice Cream, I Scream"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Guy Who Came Back",
+        "Ice Cream, I Scream"
+      ],
+      "years": [
+        1951,
+        2006
+      ]
+    },
+    {
+      "source_id": "e133423408bd11ebbd8aac1f6bf848b6",
+      "question_titles": [
+        "Vile (Film)",
+        "\u015eaban, Son Of \u015eaban"
+      ],
+      "candidates": [
+        "\u015eaban, Son Of \u015eaban",
+        "Vile (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Vile (film)",
+        "\u015eaban, Son of \u015eaban"
+      ],
+      "years": [
+        2011,
+        1977
+      ]
+    },
+    {
+      "source_id": "4f43f71308c311ebbd8dac1f6bf848b6",
+      "question_titles": [
+        "Ki Darun Dekhte",
+        "Women In The Night"
+      ],
+      "candidates": [
+        "Women In The Night",
+        "Ki Darun Dekhte"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Ki Darun Dekhte",
+        "Women in the Night"
+      ],
+      "years": [
+        2014,
+        1948
+      ]
+    },
+    {
+      "source_id": "3d7fa0e8085611ebbd59ac1f6bf848b6",
+      "question_titles": [
+        "Terang Boelan",
+        "'Night, Mother (Film)"
+      ],
+      "candidates": [
+        "Terang Boelan",
+        "'Night, Mother (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Terang Boelan",
+        "'night, Mother (film)"
+      ],
+      "years": [
+        1937,
+        1986
+      ]
+    },
+    {
+      "source_id": "cef0c6da08e211ebbda4ac1f6bf848b6",
+      "question_titles": [
+        "Off the Ledge",
+        "Nadodi"
+      ],
+      "candidates": [
+        "Nadodi",
+        "Off the Ledge"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Nadodi",
+        "Off the Ledge"
+      ],
+      "years": [
+        1966,
+        2009
+      ]
+    },
+    {
+      "source_id": "ede198b8089611ebbd76ac1f6bf848b6",
+      "question_titles": [
+        "The Iroquois Trail",
+        "808 (Film)"
+      ],
+      "candidates": [
+        "The Iroquois Trail",
+        "808 (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Iroquois Trail",
+        "808 (film)"
+      ],
+      "years": [
+        1950,
+        2015
+      ]
+    },
+    {
+      "source_id": "1ff0b385085b11ebbd5cac1f6bf848b6",
+      "question_titles": [
+        "The Amorous Corporal",
+        "The Boat Race (Film)"
+      ],
+      "candidates": [
+        "The Amorous Corporal",
+        "The Boat Race (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Amorous Corporal",
+        "The Boat Race (film)"
+      ],
+      "years": [
+        1958,
+        2009
+      ]
+    },
+    {
+      "source_id": "86560d2b084911ebbd55ac1f6bf848b6",
+      "question_titles": [
+        "Adayalam",
+        "Bharath Stores"
+      ],
+      "candidates": [
+        "Adayalam",
+        "Bharath Stores"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Adayalam",
+        "Bharath Stores"
+      ],
+      "years": [
+        1991,
+        2012
+      ]
+    },
+    {
+      "source_id": "038da69c085211ebbd58ac1f6bf848b6",
+      "question_titles": [
+        "Three Steps In The Dark",
+        "We Are From Jazz"
+      ],
+      "candidates": [
+        "Three Steps In The Dark",
+        "We Are From Jazz"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Three Steps in the Dark",
+        "We Are from Jazz"
+      ],
+      "years": [
+        1953,
+        1983
+      ]
+    },
+    {
+      "source_id": "5640e54d08f111ebbda8ac1f6bf848b6",
+      "question_titles": [
+        "A Woman Of Affairs",
+        "Namu, The Killer Whale"
+      ],
+      "candidates": [
+        "A Woman Of Affairs",
+        "Namu, The Killer Whale"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "A Woman of Affairs",
+        "Namu, the Killer Whale"
+      ],
+      "years": [
+        1928,
+        1966
+      ]
+    },
+    {
+      "source_id": "51e8b5bd095811ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Fun Size",
+        "Hapkido (Film)"
+      ],
+      "candidates": [
+        "Fun Size",
+        "Hapkido (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Fun Size",
+        "Hapkido (film)"
+      ],
+      "years": [
+        2012,
+        1972
+      ]
+    },
+    {
+      "source_id": "b28a0622095e11ebbdafac1f6bf848b6",
+      "question_titles": [
+        "Vigilante Vigilante: The Battle For Expression",
+        "Swing Out The Blues"
+      ],
+      "candidates": [
+        "Swing Out The Blues",
+        "Vigilante Vigilante: The Battle For Expression"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Vigilante Vigilante: The Battle for Expression",
+        "Swing Out the Blues"
+      ],
+      "years": [
+        2011,
+        1944
+      ]
+    },
+    {
+      "source_id": "fe486596090311ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Soft Shoes",
+        "Kaattu"
+      ],
+      "candidates": [
+        "Soft Shoes",
+        "Kaattu"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Soft Shoes",
+        "Kaattu"
+      ],
+      "years": [
+        1925,
+        2017
+      ]
+    },
+    {
+      "source_id": "fcda85f008d211ebbd96ac1f6bf848b6",
+      "question_titles": [
+        "Tin Hats",
+        "Golgo 13: The Professional"
+      ],
+      "candidates": [
+        "Tin Hats",
+        "Golgo 13: The Professional"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Tin Hats",
+        "Golgo 13: The Professional"
+      ],
+      "years": [
+        1926,
+        1983
+      ]
+    },
+    {
+      "source_id": "0bf50d8408c011ebbd8aac1f6bf848b6",
+      "question_titles": [
+        "The Truth About Emanuel",
+        "Employees Only"
+      ],
+      "candidates": [
+        "Employees Only",
+        "The Truth About Emanuel"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Truth About Emanuel",
+        "Employees Only"
+      ],
+      "years": [
+        2013,
+        1958
+      ]
+    },
+    {
+      "source_id": "bc0237f1093211ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Marquis De Sade: Justine",
+        "The Fighter"
+      ],
+      "candidates": [
+        "Marquis De Sade: Justine",
+        "The Fighter"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Marquis de Sade: Justine",
+        "The Fighter"
+      ],
+      "years": [
+        1969,
+        2010
+      ]
+    },
+    {
+      "source_id": "374bbaaf087411ebbd67ac1f6bf848b6",
+      "question_titles": [
+        "Tag Til Marked I Fjordby",
+        "Follow Me Home (Film)"
+      ],
+      "candidates": [
+        "Tag Til Marked I Fjordby",
+        "Follow Me Home (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Tag til marked i Fjordby",
+        "Follow Me Home (film)"
+      ],
+      "years": [
+        1957,
+        1996
+      ]
+    },
+    {
+      "source_id": "60566090090f11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "The Human Tornado",
+        "The Priest'S Secret"
+      ],
+      "candidates": [
+        "The Priest'S Secret",
+        "The Human Tornado"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Human Tornado",
+        "The Priest's Secret"
+      ],
+      "years": [
+        1976,
+        1941
+      ]
+    },
+    {
+      "source_id": "a1c9c58308ca11ebbd92ac1f6bf848b6",
+      "question_titles": [
+        "Vishudhan",
+        "The Traveling Saleswoman"
+      ],
+      "candidates": [
+        "The Traveling Saleswoman",
+        "Vishudhan"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Vishudhan",
+        "The Traveling Saleswoman"
+      ],
+      "years": [
+        2013,
+        1950
+      ]
+    },
+    {
+      "source_id": "07299dec097c11ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Spread (Film)",
+        "The Private Affairs Of Bel Ami"
+      ],
+      "candidates": [
+        "The Private Affairs Of Bel Ami",
+        "Spread (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Spread (film)",
+        "The Private Affairs of Bel Ami"
+      ],
+      "years": [
+        2009,
+        1947
+      ]
+    },
+    {
+      "source_id": "97ce7fbf084a11ebbd56ac1f6bf848b6",
+      "question_titles": [
+        "Kaalia",
+        "Aridhu Aridhu"
+      ],
+      "candidates": [
+        "Kaalia",
+        "Aridhu Aridhu"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Aridhu Aridhu",
+        "Kaalia"
+      ],
+      "years": [
+        2010,
+        1981
+      ]
+    },
+    {
+      "source_id": "7b336fa0088f11ebbd72ac1f6bf848b6",
+      "question_titles": [
+        "Bangkok Knockout",
+        "High Crime"
+      ],
+      "candidates": [
+        "Bangkok Knockout",
+        "High Crime"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Bangkok Knockout",
+        "High Crime"
+      ],
+      "years": [
+        2010,
+        1973
+      ]
+    },
+    {
+      "source_id": "5ed0bc4a097b11ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Ganga Maiyya Tohe Piyari Chadhaibo",
+        "Olavina Udugore"
+      ],
+      "candidates": [
+        "Ganga Maiyya Tohe Piyari Chadhaibo",
+        "Olavina Udugore"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Ganga Maiyya Tohe Piyari Chadhaibo",
+        "Olavina Udugore"
+      ],
+      "years": [
+        1963,
+        1987
+      ]
+    },
+    {
+      "source_id": "8c77ac61096e11ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Meet Me At Dawn",
+        "Netru Indru"
+      ],
+      "candidates": [
+        "Meet Me At Dawn",
+        "Netru Indru"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Meet Me at Dawn",
+        "Netru Indru"
+      ],
+      "years": [
+        1947,
+        2014
+      ]
+    },
+    {
+      "source_id": "7fc52fc1092011ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "O Descobrimento Do Brasil (Film)",
+        "Halleluja For Django"
+      ],
+      "candidates": [
+        "Halleluja For Django",
+        "O Descobrimento Do Brasil (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "O Descobrimento do Brasil (film)",
+        "Halleluja for Django"
+      ],
+      "years": [
+        1936,
+        1967
+      ]
+    },
+    {
+      "source_id": "910bcb6a087311ebbd66ac1f6bf848b6",
+      "question_titles": [
+        "Neither Rich Nor Poor",
+        "On Board (Film)"
+      ],
+      "candidates": [
+        "Neither Rich Nor Poor",
+        "On Board (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Neither Rich nor Poor",
+        "On Board (film)"
+      ],
+      "years": [
+        1953,
+        1998
+      ]
+    },
+    {
+      "source_id": "6d2e502a094111ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Rose Of Blood",
+        "The Atomic City"
+      ],
+      "candidates": [
+        "The Rose Of Blood",
+        "The Atomic City"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Rose of Blood",
+        "The Atomic City"
+      ],
+      "years": [
+        1917,
+        1952
+      ]
+    },
+    {
+      "source_id": "257e107e093b11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Vigilantes Are Coming",
+        "The Sense of Wonder"
+      ],
+      "candidates": [
+        "The Vigilantes Are Coming",
+        "The Sense of Wonder"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Sense of Wonder",
+        "The Vigilantes Are Coming"
+      ],
+      "years": [
+        2015,
+        1936
+      ]
+    },
+    {
+      "source_id": "c86a07a008f011ebbda8ac1f6bf848b6",
+      "question_titles": [
+        "I Kiss The Hand",
+        "Blackthorn (Film)"
+      ],
+      "candidates": [
+        "I Kiss The Hand",
+        "Blackthorn (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "I Kiss the Hand",
+        "Blackthorn (film)"
+      ],
+      "years": [
+        1973,
+        2011
+      ]
+    },
+    {
+      "source_id": "abde00b608ee11ebbda8ac1f6bf848b6",
+      "question_titles": [
+        "A Quiet Day In Belfast",
+        "Prison Dogs"
+      ],
+      "candidates": [
+        "Prison Dogs",
+        "A Quiet Day In Belfast"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "A Quiet Day in Belfast",
+        "Prison Dogs"
+      ],
+      "years": [
+        1974,
+        2016
+      ]
+    },
+    {
+      "source_id": "de73b6dc08de11ebbd9fac1f6bf848b6",
+      "question_titles": [
+        "I Wish I Knew",
+        "Wills & Burke"
+      ],
+      "candidates": [
+        "I Wish I Knew",
+        "Wills & Burke"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "I Wish I Knew",
+        "Wills & Burke"
+      ],
+      "years": [
+        2010,
+        1985
+      ]
+    },
+    {
+      "source_id": "5a88d2f9088411ebbd6dac1f6bf848b6",
+      "question_titles": [
+        "In Peaceful Time",
+        "The New Klondike"
+      ],
+      "candidates": [
+        "The New Klondike",
+        "In Peaceful Time"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The New Klondike",
+        "In Peaceful Time"
+      ],
+      "years": [
+        1926,
+        1950
+      ]
+    },
+    {
+      "source_id": "06fa0eef097711ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "The House On Trubnaya",
+        "A Good Year"
+      ],
+      "candidates": [
+        "The House On Trubnaya",
+        "A Good Year"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The House on Trubnaya",
+        "A Good Year"
+      ],
+      "years": [
+        1928,
+        2006
+      ]
+    },
+    {
+      "source_id": "7d4f16d0090a11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Killer Bitch",
+        "The Phantom From 10,000 Leagues"
+      ],
+      "candidates": [
+        "The Phantom From 10,000 Leagues",
+        "Killer Bitch"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Killer Bitch",
+        "The Phantom from 10,000 Leagues"
+      ],
+      "years": [
+        2010,
+        1955
+      ]
+    },
+    {
+      "source_id": "99e4e0b408ad11ebbd83ac1f6bf848b6",
+      "question_titles": [
+        "S. P. Bhargavi",
+        "Si Adelita Se Fuera Con Otro"
+      ],
+      "candidates": [
+        "Si Adelita Se Fuera Con Otro",
+        "S. P. Bhargavi"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "S. P. Bhargavi",
+        "Si Adelita se fuera con otro"
+      ],
+      "years": [
+        1991,
+        1948
+      ]
+    },
+    {
+      "source_id": "4a48b396090511ebbdadac1f6bf848b6",
+      "question_titles": [
+        "The Nephews Of Zorro",
+        "Photographic Memory (Film)"
+      ],
+      "candidates": [
+        "The Nephews Of Zorro",
+        "Photographic Memory (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Nephews of Zorro",
+        "Photographic Memory (film)"
+      ],
+      "years": [
+        1968,
+        2011
+      ]
+    },
+    {
+      "source_id": "f62a6d0f092911ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "April 1 Vidudala",
+        "For Happiness"
+      ],
+      "candidates": [
+        "April 1 Vidudala",
+        "For Happiness"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "April 1 Vidudala",
+        "For Happiness"
+      ],
+      "years": [
+        1991,
+        1917
+      ]
+    },
+    {
+      "source_id": "391a68ce08c111ebbd8bac1f6bf848b6",
+      "question_titles": [
+        "Iddaru Attala Muddula Alludu",
+        "The Effect Of Gamma Rays On Man-In-The-Moon Marigolds (Film)"
+      ],
+      "candidates": [
+        "Iddaru Attala Muddula Alludu",
+        "The Effect Of Gamma Rays On Man-In-The-Moon Marigolds (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Iddaru Attala Muddula Alludu",
+        "The Effect of Gamma Rays on Man-in-the-Moon Marigolds (film)"
+      ],
+      "years": [
+        2006,
+        1972
+      ]
+    },
+    {
+      "source_id": "544c2dd6094e11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Diamond Master",
+        "George And Mildred (Film)"
+      ],
+      "candidates": [
+        "The Diamond Master",
+        "George And Mildred (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Diamond Master",
+        "George and Mildred (film)"
+      ],
+      "years": [
+        1929,
+        1980
+      ]
+    },
+    {
+      "source_id": "1eaa904c08b511ebbd88ac1f6bf848b6",
+      "question_titles": [
+        "Nallavanukku Nallavan",
+        "Poms (Film)"
+      ],
+      "candidates": [
+        "Nallavanukku Nallavan",
+        "Poms (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Nallavanukku Nallavan",
+        "Poms (film)"
+      ],
+      "years": [
+        1984,
+        2019
+      ]
+    },
+    {
+      "source_id": "50ba992208f011ebbda8ac1f6bf848b6",
+      "question_titles": [
+        "Charlie Chan In Rio",
+        "El Cl\u00e1sico (Film)"
+      ],
+      "candidates": [
+        "Charlie Chan In Rio",
+        "El Cl\u00e1sico (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Charlie Chan in Rio",
+        "El cl\u00e1sico (film)"
+      ],
+      "years": [
+        1941,
+        2015
+      ]
+    },
+    {
+      "source_id": "cd51e11e08fc11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Welcome To Home Gori",
+        "Good Sam"
+      ],
+      "candidates": [
+        "Good Sam",
+        "Welcome To Home Gori"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Welcome to Home Gori",
+        "Good Sam"
+      ],
+      "years": [
+        1990,
+        1948
+      ]
+    },
+    {
+      "source_id": "cd4618e6086111ebbd5dac1f6bf848b6",
+      "question_titles": [
+        "Such Great Foolishness",
+        "Film Geek"
+      ],
+      "candidates": [
+        "Such Great Foolishness",
+        "Film Geek"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Such Great Foolishness",
+        "Film Geek"
+      ],
+      "years": [
+        1937,
+        2005
+      ]
+    },
+    {
+      "source_id": "2c022cab095711ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Tang Wong",
+        "Leadville Gunslinger"
+      ],
+      "candidates": [
+        "Leadville Gunslinger",
+        "Tang Wong"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Tang Wong",
+        "Leadville Gunslinger"
+      ],
+      "years": [
+        2013,
+        1952
+      ]
+    },
+    {
+      "source_id": "cfe21b8a091b11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Four Ways Out",
+        "The Ring Of The Empress"
+      ],
+      "candidates": [
+        "The Ring Of The Empress",
+        "Four Ways Out"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Four Ways Out",
+        "The Ring of the Empress"
+      ],
+      "years": [
+        1951,
+        1930
+      ]
+    },
+    {
+      "source_id": "3e800c54094511ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Bach The Millionaire",
+        "In Search Of A Golden Sky"
+      ],
+      "candidates": [
+        "Bach The Millionaire",
+        "In Search Of A Golden Sky"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Bach the Millionaire",
+        "In Search of a Golden Sky"
+      ],
+      "years": [
+        1933,
+        1984
+      ]
+    },
+    {
+      "source_id": "b5d1d2ef092f11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Strange Case Of Dr. Meade",
+        "The Does (Film)"
+      ],
+      "candidates": [
+        "The Strange Case Of Dr. Meade",
+        "The Does (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Strange Case of Dr. Meade",
+        "The Does (film)"
+      ],
+      "years": [
+        1938,
+        1968
+      ]
+    },
+    {
+      "source_id": "3f02637c096811ebbdafac1f6bf848b6",
+      "question_titles": [
+        "Maduve Mane",
+        "The Enchanting Shadow"
+      ],
+      "candidates": [
+        "The Enchanting Shadow",
+        "Maduve Mane"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Maduve Mane",
+        "The Enchanting Shadow"
+      ],
+      "years": [
+        2011,
+        1960
+      ]
+    },
+    {
+      "source_id": "8ccc5067086b11ebbd5fac1f6bf848b6",
+      "question_titles": [
+        "A Sailor Tramp",
+        "Kutti Pisasu"
+      ],
+      "candidates": [
+        "A Sailor Tramp",
+        "Kutti Pisasu"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "A Sailor Tramp",
+        "Kutti Pisasu"
+      ],
+      "years": [
+        1922,
+        2010
+      ]
+    },
+    {
+      "source_id": "db6f63c0094711ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Ezop",
+        "Neythukaran"
+      ],
+      "candidates": [
+        "Neythukaran",
+        "Ezop"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Neythukaran",
+        "Ezop"
+      ],
+      "years": [
+        2002,
+        1969
+      ]
+    },
+    {
+      "source_id": "c1400502091a11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Day Stars",
+        "Final Destination 3"
+      ],
+      "candidates": [
+        "Day Stars",
+        "Final Destination 3"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Day Stars",
+        "Final Destination 3"
+      ],
+      "years": [
+        1966,
+        2006
+      ]
+    },
+    {
+      "source_id": "a905349508ef11ebbda8ac1f6bf848b6",
+      "question_titles": [
+        "Znaki Na Drodze",
+        "Headin' South"
+      ],
+      "candidates": [
+        "Znaki Na Drodze",
+        "Headin' South"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Znaki na drodze",
+        "Headin' South"
+      ],
+      "years": [
+        1970,
+        1918
+      ]
+    },
+    {
+      "source_id": "fa7c80f0087911ebbd67ac1f6bf848b6",
+      "question_titles": [
+        "Andre (Film)",
+        "Blackboard Jungle"
+      ],
+      "candidates": [
+        "Blackboard Jungle",
+        "Andre (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Andre (film)",
+        "Blackboard Jungle"
+      ],
+      "years": [
+        1994,
+        1955
+      ]
+    },
+    {
+      "source_id": "128243ba095b11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Girls In White",
+        "Ugler I Mosen"
+      ],
+      "candidates": [
+        "Girls In White",
+        "Ugler I Mosen"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Girls in White",
+        "Ugler i mosen"
+      ],
+      "years": [
+        1936,
+        1959
+      ]
+    },
+    {
+      "source_id": "d213492208cf11ebbd95ac1f6bf848b6",
+      "question_titles": [
+        "Batasari",
+        "No Scandal"
+      ],
+      "candidates": [
+        "Batasari",
+        "No Scandal"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "No Scandal",
+        "Batasari"
+      ],
+      "years": [
+        1999,
+        1961
+      ]
+    },
+    {
+      "source_id": "92151a0f086811ebbd5eac1f6bf848b6",
+      "question_titles": [
+        "The Adventures Of Priscilla, Queen Of The Desert",
+        "Arab Blues"
+      ],
+      "candidates": [
+        "The Adventures Of Priscilla, Queen Of The Desert",
+        "Arab Blues"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Adventures of Priscilla, Queen of the Desert",
+        "Arab Blues"
+      ],
+      "years": [
+        1994,
+        2019
+      ]
+    },
+    {
+      "source_id": "0ce96dc2090b11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Bucking The Truth",
+        "The Man From Elysian Fields"
+      ],
+      "candidates": [
+        "Bucking The Truth",
+        "The Man From Elysian Fields"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Bucking the Truth",
+        "The Man from Elysian Fields"
+      ],
+      "years": [
+        1926,
+        2001
+      ]
+    },
+    {
+      "source_id": "f72748c8090211ebbdadac1f6bf848b6",
+      "question_titles": [
+        "The Son Of Robin Hood",
+        "How To Draw A Perfect Circle"
+      ],
+      "candidates": [
+        "The Son Of Robin Hood",
+        "How To Draw A Perfect Circle"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Son of Robin Hood",
+        "How to Draw a Perfect Circle"
+      ],
+      "years": [
+        1958,
+        2009
+      ]
+    },
+    {
+      "source_id": "b0816260093d11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Jim Bludso",
+        "Raiders Of Tomahawk Creek"
+      ],
+      "candidates": [
+        "Jim Bludso",
+        "Raiders Of Tomahawk Creek"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Jim Bludso",
+        "Raiders of Tomahawk Creek"
+      ],
+      "years": [
+        1917,
+        1950
+      ]
+    },
+    {
+      "source_id": "a14fee3c08eb11ebbda7ac1f6bf848b6",
+      "question_titles": [
+        "Mukhsin",
+        "Aaltoska Orkaniseeraa"
+      ],
+      "candidates": [
+        "Aaltoska Orkaniseeraa",
+        "Mukhsin"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Mukhsin",
+        "Aaltoska orkaniseeraa"
+      ],
+      "years": [
+        2006,
+        1949
+      ]
+    },
+    {
+      "source_id": "9e5eac82094611ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Bhoomiyile Malakha",
+        "Growth (Film)"
+      ],
+      "candidates": [
+        "Bhoomiyile Malakha",
+        "Growth (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Bhoomiyile Malakha",
+        "Growth (film)"
+      ],
+      "years": [
+        1965,
+        2010
+      ]
+    },
+    {
+      "source_id": "24059fa2092a11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Raze (Film)",
+        "Princess Of The Nile"
+      ],
+      "candidates": [
+        "Princess Of The Nile",
+        "Raze (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Raze (film)",
+        "Princess of the Nile"
+      ],
+      "years": [
+        2013,
+        1954
+      ]
+    },
+    {
+      "source_id": "47fbaca9093f11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Bolted Door",
+        "Welcome To F.L."
+      ],
+      "candidates": [
+        "Welcome To F.L.",
+        "The Bolted Door"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "The Bolted Door",
+        "Welcome to F.L."
+      ],
+      "years": [
+        1923,
+        2015
+      ]
+    },
+    {
+      "source_id": "ffe6e159093e11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Love Comes Quietly",
+        "Lawless Range"
+      ],
+      "candidates": [
+        "Lawless Range",
+        "Love Comes Quietly"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Love Comes Quietly",
+        "Lawless Range"
+      ],
+      "years": [
+        1973,
+        1935
+      ]
+    },
+    {
+      "source_id": "9ffa9f74089311ebbd75ac1f6bf848b6",
+      "question_titles": [
+        "Cocoon: The Return",
+        "Men On Call"
+      ],
+      "candidates": [
+        "Cocoon: The Return",
+        "Men On Call"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Cocoon: The Return",
+        "Men on Call"
+      ],
+      "years": [
+        1988,
+        1931
+      ]
+    },
+    {
+      "source_id": "e2f7b6b1091511ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Los Chiflados Del Batall\u00f3n",
+        "Double Xposure"
+      ],
+      "candidates": [
+        "Los Chiflados Del Batall\u00f3n",
+        "Double Xposure"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Los Chiflados del batall\u00f3n",
+        "Double Xposure"
+      ],
+      "years": [
+        1975,
+        2012
+      ]
+    },
+    {
+      "source_id": "8d40859d08c511ebbd8eac1f6bf848b6",
+      "question_titles": [
+        "Raw Timber",
+        "Raattinam"
+      ],
+      "candidates": [
+        "Raw Timber",
+        "Raattinam"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Raattinam",
+        "Raw Timber"
+      ],
+      "years": [
+        2012,
+        1937
+      ]
+    },
+    {
+      "source_id": "188d183d08b111ebbd85ac1f6bf848b6",
+      "question_titles": [
+        "The Devil At His Elbow",
+        "The Naked Brigade"
+      ],
+      "candidates": [
+        "The Devil At His Elbow",
+        "The Naked Brigade"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Devil at His Elbow",
+        "The Naked Brigade"
+      ],
+      "years": [
+        1916,
+        1965
+      ]
+    },
+    {
+      "source_id": "a0e250b5094a11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Hasyaratna Ramakrishna",
+        "Le Li\u00e8vre De Vatanen"
+      ],
+      "candidates": [
+        "Le Li\u00e8vre De Vatanen",
+        "Hasyaratna Ramakrishna"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Hasyaratna Ramakrishna",
+        "Le Li\u00e8vre de Vatanen"
+      ],
+      "years": [
+        1982,
+        2006
+      ]
+    },
+    {
+      "source_id": "0c90bda808fa11ebbdacac1f6bf848b6",
+      "question_titles": [
+        "Fun (Film)",
+        "The Locked Door"
+      ],
+      "candidates": [
+        "The Locked Door",
+        "Fun (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Fun (film)",
+        "The Locked Door"
+      ],
+      "years": [
+        1994,
+        1929
+      ]
+    },
+    {
+      "source_id": "39b4385708e311ebbda4ac1f6bf848b6",
+      "question_titles": [
+        "A Rough Passage",
+        "Love, Bitter"
+      ],
+      "candidates": [
+        "A Rough Passage",
+        "Love, Bitter"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "A Rough Passage",
+        "Love, Bitter"
+      ],
+      "years": [
+        1922,
+        2009
+      ]
+    },
+    {
+      "source_id": "c57cf5f008b111ebbd85ac1f6bf848b6",
+      "question_titles": [
+        "Lotus Lady",
+        "Dingaka"
+      ],
+      "candidates": [
+        "Lotus Lady",
+        "Dingaka"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Dingaka",
+        "Lotus Lady"
+      ],
+      "years": [
+        1965,
+        1930
+      ]
+    },
+    {
+      "source_id": "7d313c98085f11ebbd5cac1f6bf848b6",
+      "question_titles": [
+        "Spymate",
+        "Neither By Day Nor By Night"
+      ],
+      "candidates": [
+        "Neither By Day Nor By Night",
+        "Spymate"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Spymate",
+        "Neither by Day nor by Night"
+      ],
+      "years": [
+        2006,
+        1972
+      ]
+    },
+    {
+      "source_id": "4eeb25e0095f11ebbdafac1f6bf848b6",
+      "question_titles": [
+        "The Organization (Film)",
+        "An Inaccurate Memoir"
+      ],
+      "candidates": [
+        "An Inaccurate Memoir",
+        "The Organization (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "The Organization (film)",
+        "An Inaccurate Memoir"
+      ],
+      "years": [
+        1971,
+        2012
+      ]
+    },
+    {
+      "source_id": "9de27b55085811ebbd5bac1f6bf848b6",
+      "question_titles": [
+        "Yours (Film)",
+        "The Second In Command"
+      ],
+      "candidates": [
+        "The Second In Command",
+        "Yours (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Yours (film)",
+        "The Second in Command"
+      ],
+      "years": [
+        2010,
+        1915
+      ]
+    },
+    {
+      "source_id": "bf81c3a8097511ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Exile Express",
+        "Requiem for a Gunfighter"
+      ],
+      "candidates": [
+        "Exile Express",
+        "Requiem for a Gunfighter"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Requiem for a Gunfighter",
+        "Exile Express"
+      ],
+      "years": [
+        1965,
+        1939
+      ]
+    },
+    {
+      "source_id": "b4c6b362096b11ebbdafac1f6bf848b6",
+      "question_titles": [
+        "Holy Week (Film)",
+        "Hvad Vil De Ha'?"
+      ],
+      "candidates": [
+        "Hvad Vil De Ha'?",
+        "Holy Week (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Holy Week (film)",
+        "Hvad vil De ha'?"
+      ],
+      "years": [
+        1995,
+        1956
+      ]
+    },
+    {
+      "source_id": "2071b12008a911ebbd7fac1f6bf848b6",
+      "question_titles": [
+        "Stones At The Max",
+        "Jersey Boys (Film)"
+      ],
+      "candidates": [
+        "Stones At The Max",
+        "Jersey Boys (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Stones at the Max",
+        "Jersey Boys (film)"
+      ],
+      "years": [
+        1991,
+        2014
+      ]
+    },
+    {
+      "source_id": "ccececce096411ebbdafac1f6bf848b6",
+      "question_titles": [
+        "The Crime At Blossoms",
+        "Rhymes For Young Ghouls"
+      ],
+      "candidates": [
+        "The Crime At Blossoms",
+        "Rhymes For Young Ghouls"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Crime at Blossoms",
+        "Rhymes for Young Ghouls"
+      ],
+      "years": [
+        1933,
+        2013
+      ]
+    },
+    {
+      "source_id": "780d543a092f11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Nostril Picker",
+        "Divya Premaya"
+      ],
+      "candidates": [
+        "The Nostril Picker",
+        "Divya Premaya"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "The Nostril Picker",
+        "Divya Premaya"
+      ],
+      "years": [
+        1993,
+        1948
+      ]
+    },
+    {
+      "source_id": "a78d9854086b11ebbd5fac1f6bf848b6",
+      "question_titles": [
+        "The Break-Up Artist",
+        "Tout Chante Autour De Moi"
+      ],
+      "candidates": [
+        "The Break-Up Artist",
+        "Tout Chante Autour De Moi"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "The Break-Up Artist",
+        "Tout chante autour de moi"
+      ],
+      "years": [
+        2009,
+        1954
+      ]
+    },
+    {
+      "source_id": "1a634337094011ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Mark Of The Skunk",
+        "Bollywood/Hollywood"
+      ],
+      "candidates": [
+        "Bollywood/Hollywood",
+        "The Mark Of The Skunk"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "The Mark of the Skunk",
+        "Bollywood/Hollywood"
+      ],
+      "years": [
+        1950,
+        2002
+      ]
+    },
+    {
+      "source_id": "240262de086911ebbd5eac1f6bf848b6",
+      "question_titles": [
+        "Frozen Justice",
+        "Mrs Henderson Presents"
+      ],
+      "candidates": [
+        "Frozen Justice",
+        "Mrs Henderson Presents"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Frozen Justice",
+        "Mrs Henderson Presents"
+      ],
+      "years": [
+        1929,
+        2005
+      ]
+    },
+    {
+      "source_id": "1520f672085311ebbd58ac1f6bf848b6",
+      "question_titles": [
+        "A Short Vision",
+        "Idhaya Nayagan"
+      ],
+      "candidates": [
+        "A Short Vision",
+        "Idhaya Nayagan"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Idhaya Nayagan",
+        "A Short Vision"
+      ],
+      "years": [
+        1993,
+        1956
+      ]
+    },
+    {
+      "source_id": "d79a0e0508ef11ebbda8ac1f6bf848b6",
+      "question_titles": [
+        "Bad Eggs",
+        "Ces Dames S'En M\u00ealent"
+      ],
+      "candidates": [
+        "Bad Eggs",
+        "Ces Dames S'En M\u00ealent"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Bad Eggs",
+        "Ces dames s'en m\u00ealent"
+      ],
+      "years": [
+        2003,
+        1965
+      ]
+    },
+    {
+      "source_id": "36d818b4085411ebbd59ac1f6bf848b6",
+      "question_titles": [
+        "Raaj Tilak",
+        "Honour Me"
+      ],
+      "candidates": [
+        "Honour Me",
+        "Raaj Tilak"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Honour Me",
+        "Raaj Tilak"
+      ],
+      "years": [
+        2008,
+        1984
+      ]
+    },
+    {
+      "source_id": "dad410e6085711ebbd5aac1f6bf848b6",
+      "question_titles": [
+        "Cellmates",
+        "Silent Running"
+      ],
+      "candidates": [
+        "Silent Running",
+        "Cellmates"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Cellmates",
+        "Silent Running"
+      ],
+      "years": [
+        2011,
+        1972
+      ]
+    },
+    {
+      "source_id": "14b83f7d08b911ebbd88ac1f6bf848b6",
+      "question_titles": [
+        "Adventures of the Bengal Lancers",
+        "Land Gold Women"
+      ],
+      "candidates": [
+        "Land Gold Women",
+        "Adventures of the Bengal Lancers"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Land Gold Women",
+        "Adventures of the Bengal Lancers"
+      ],
+      "years": [
+        2011,
+        1964
+      ]
+    },
+    {
+      "source_id": "95b84e62096f11ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Whistling In Dixie",
+        "Mallige Hoove"
+      ],
+      "candidates": [
+        "Whistling In Dixie",
+        "Mallige Hoove"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Whistling in Dixie",
+        "Mallige Hoove"
+      ],
+      "years": [
+        1942,
+        1992
+      ]
+    },
+    {
+      "source_id": "8ae25b64090f11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Contemporary Indian Sculpture",
+        "Oh, For A Man!"
+      ],
+      "candidates": [
+        "Oh, For A Man!",
+        "Contemporary Indian Sculpture"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Contemporary Indian Sculpture",
+        "Oh, For a Man!"
+      ],
+      "years": [
+        1987,
+        1930
+      ]
+    },
+    {
+      "source_id": "6892ab2f095811ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Tih Minh",
+        "Dharani (Film)"
+      ],
+      "candidates": [
+        "Tih Minh",
+        "Dharani (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Tih Minh",
+        "Dharani (film)"
+      ],
+      "years": [
+        1918,
+        2015
+      ]
+    },
+    {
+      "source_id": "369dd8fc08f911ebbdaaac1f6bf848b6",
+      "question_titles": [
+        "Barbary Sheep (Film)",
+        "Camerieri"
+      ],
+      "candidates": [
+        "Camerieri",
+        "Barbary Sheep (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Barbary Sheep (film)",
+        "Camerieri"
+      ],
+      "years": [
+        1917,
+        1995
+      ]
+    },
+    {
+      "source_id": "2bfcc7cf092311ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Outcome",
+        "Baba Yaga (Film)"
+      ],
+      "candidates": [
+        "The Outcome",
+        "Baba Yaga (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "The Outcome",
+        "Baba Yaga (film)"
+      ],
+      "years": [
+        2005,
+        1973
+      ]
+    },
+    {
+      "source_id": "51258c9a08f911ebbdaaac1f6bf848b6",
+      "question_titles": [
+        "Shirdi Sai",
+        "Dance, Girl, Dance"
+      ],
+      "candidates": [
+        "Shirdi Sai",
+        "Dance, Girl, Dance"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Shirdi Sai",
+        "Dance, Girl, Dance"
+      ],
+      "years": [
+        2012,
+        1940
+      ]
+    },
+    {
+      "source_id": "a3798048094211ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Rocky Road To Dublin (Film)",
+        "A Notorious Affair"
+      ],
+      "candidates": [
+        "A Notorious Affair",
+        "Rocky Road To Dublin (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Rocky Road to Dublin (film)",
+        "A Notorious Affair"
+      ],
+      "years": [
+        1967,
+        1930
+      ]
+    },
+    {
+      "source_id": "d8ba8bed095011ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Qualified Adventurer",
+        "American Violet"
+      ],
+      "candidates": [
+        "The Qualified Adventurer",
+        "American Violet"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Qualified Adventurer",
+        "American Violet"
+      ],
+      "years": [
+        1925,
+        2008
+      ]
+    },
+    {
+      "source_id": "3b8d0c41091d11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Rugged",
+        "Safar Barlik (Film)"
+      ],
+      "candidates": [
+        "Rugged",
+        "Safar Barlik (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Rugged",
+        "Safar Barlik (film)"
+      ],
+      "years": [
+        2019,
+        1967
+      ]
+    },
+    {
+      "source_id": "c8273124084a11ebbd56ac1f6bf848b6",
+      "question_titles": [
+        "The Second Wind",
+        "Bipasha (Film)"
+      ],
+      "candidates": [
+        "The Second Wind",
+        "Bipasha (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "The Second Wind",
+        "Bipasha (film)"
+      ],
+      "years": [
+        2007,
+        1962
+      ]
+    },
+    {
+      "source_id": "4e5369b7093811ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "J'Ai Faim !!!",
+        "El Cielo En Las Manos"
+      ],
+      "candidates": [
+        "El Cielo En Las Manos",
+        "J'Ai Faim !!!"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "J'ai faim !!!",
+        "El Cielo en las manos"
+      ],
+      "years": [
+        2001,
+        1950
+      ]
+    },
+    {
+      "source_id": "6584ff97085d11ebbd5cac1f6bf848b6",
+      "question_titles": [
+        "Volver",
+        "Money Madness"
+      ],
+      "candidates": [
+        "Money Madness",
+        "Volver"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Money Madness",
+        "Volver"
+      ],
+      "years": [
+        1948,
+        2006
+      ]
+    },
+    {
+      "source_id": "f0642746095011ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Trainee Day",
+        "Callan (Film)"
+      ],
+      "candidates": [
+        "Trainee Day",
+        "Callan (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Trainee Day",
+        "Callan (film)"
+      ],
+      "years": [
+        2016,
+        1974
+      ]
+    },
+    {
+      "source_id": "d02c6462095a11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Darvinte Parinamam",
+        "Obey The Law"
+      ],
+      "candidates": [
+        "Darvinte Parinamam",
+        "Obey The Law"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Darvinte Parinamam",
+        "Obey the Law"
+      ],
+      "years": [
+        2016,
+        1926
+      ]
+    },
+    {
+      "source_id": "2224a1e808c611ebbd90ac1f6bf848b6",
+      "question_titles": [
+        "The Hour and Turn of Augusto Matraga",
+        "A Dark Truth"
+      ],
+      "candidates": [
+        "A Dark Truth",
+        "The Hour and Turn of Augusto Matraga"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "A Dark Truth",
+        "The Hour and Turn of Augusto Matraga"
+      ],
+      "years": [
+        2012,
+        1965
+      ]
+    },
+    {
+      "source_id": "59e7f77a093311ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Suck (Film)",
+        "The Girl Who Forgot"
+      ],
+      "candidates": [
+        "The Girl Who Forgot",
+        "Suck (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Suck (film)",
+        "The Girl Who Forgot"
+      ],
+      "years": [
+        2009,
+        1940
+      ]
+    },
+    {
+      "source_id": "572dc32e090e11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Berlin, I Love You",
+        "Merchant Of Love"
+      ],
+      "candidates": [
+        "Merchant Of Love",
+        "Berlin, I Love You"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Berlin, I Love You",
+        "Merchant of Love"
+      ],
+      "years": [
+        2019,
+        1935
+      ]
+    },
+    {
+      "source_id": "e95b464e08f311ebbdaaac1f6bf848b6",
+      "question_titles": [
+        "Goodbye Dear Moon",
+        "The Blue-Eyed Bandit"
+      ],
+      "candidates": [
+        "The Blue-Eyed Bandit",
+        "Goodbye Dear Moon"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Goodbye Dear Moon",
+        "The Blue-Eyed Bandit"
+      ],
+      "years": [
+        2004,
+        1980
+      ]
+    },
+    {
+      "source_id": "c588b58e096011ebbdafac1f6bf848b6",
+      "question_titles": [
+        "The Dice Woman",
+        "Gook (Film)"
+      ],
+      "candidates": [
+        "The Dice Woman",
+        "Gook (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Dice Woman",
+        "Gook (film)"
+      ],
+      "years": [
+        1926,
+        2017
+      ]
+    },
+    {
+      "source_id": "29492aca090211ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Huellas Del Pasado",
+        "La Clase"
+      ],
+      "candidates": [
+        "La Clase",
+        "Huellas Del Pasado"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Huellas del pasado",
+        "La Clase"
+      ],
+      "years": [
+        1950,
+        2007
+      ]
+    },
+    {
+      "source_id": "f069dd2b088011ebbd6dac1f6bf848b6",
+      "question_titles": [
+        "Two-Man Submarine",
+        "Pratima Aur Paayal"
+      ],
+      "candidates": [
+        "Two-Man Submarine",
+        "Pratima Aur Paayal"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Pratima Aur Paayal",
+        "Two-Man Submarine"
+      ],
+      "years": [
+        1977,
+        1944
+      ]
+    },
+    {
+      "source_id": "d6f28645094811ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Johnny Apollo (Film)",
+        "The Silent Lie"
+      ],
+      "candidates": [
+        "The Silent Lie",
+        "Johnny Apollo (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Johnny Apollo (film)",
+        "The Silent Lie"
+      ],
+      "years": [
+        1940,
+        1917
+      ]
+    },
+    {
+      "source_id": "6000f01f095b11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Ernest The Rebel",
+        "The Tailor (Film)"
+      ],
+      "candidates": [
+        "Ernest The Rebel",
+        "The Tailor (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Ernest the Rebel",
+        "The Tailor (film)"
+      ],
+      "years": [
+        1938,
+        2017
+      ]
+    },
+    {
+      "source_id": "07826f61088911ebbd6eac1f6bf848b6",
+      "question_titles": [
+        "Case Of The Naves Brothers",
+        "R\u00eaves De Poussi\u00e8re"
+      ],
+      "candidates": [
+        "Case Of The Naves Brothers",
+        "R\u00eaves De Poussi\u00e8re"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Case of the Naves Brothers",
+        "R\u00eaves de poussi\u00e8re"
+      ],
+      "years": [
+        1967,
+        2006
+      ]
+    },
+    {
+      "source_id": "b8e578dd091811ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Imperfect Lover",
+        "Of Fathers And Sons"
+      ],
+      "candidates": [
+        "The Imperfect Lover",
+        "Of Fathers And Sons"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Imperfect Lover",
+        "Of Fathers and Sons"
+      ],
+      "years": [
+        1921,
+        2017
+      ]
+    },
+    {
+      "source_id": "1f697282090711ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Desire In The Dust",
+        "In The Beginning There Was Underwear"
+      ],
+      "candidates": [
+        "Desire In The Dust",
+        "In The Beginning There Was Underwear"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Desire in the Dust",
+        "In the Beginning There Was Underwear"
+      ],
+      "years": [
+        1960,
+        1999
+      ]
+    },
+    {
+      "source_id": "65f1df29094111ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Gambling Ship",
+        "Adultery: A User'S Guide"
+      ],
+      "candidates": [
+        "Adultery: A User'S Guide",
+        "Gambling Ship"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Gambling Ship",
+        "Adultery: A User's Guide"
+      ],
+      "years": [
+        1933,
+        1995
+      ]
+    },
+    {
+      "source_id": "7e962939098111ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Know Your Men",
+        "The Halliday Brand"
+      ],
+      "candidates": [
+        "Know Your Men",
+        "The Halliday Brand"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Know Your Men",
+        "The Halliday Brand"
+      ],
+      "years": [
+        1921,
+        1957
+      ]
+    },
+    {
+      "source_id": "19cc55c7089f11ebbd78ac1f6bf848b6",
+      "question_titles": [
+        "Everything For The Woman",
+        "Some People (Film)"
+      ],
+      "candidates": [
+        "Everything For The Woman",
+        "Some People (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Everything for the Woman",
+        "Some People (film)"
+      ],
+      "years": [
+        1934,
+        1962
+      ]
+    },
+    {
+      "source_id": "1ea8d43708bb11ebbd88ac1f6bf848b6",
+      "question_titles": [
+        "The Man Who Lies",
+        "The Coffin"
+      ],
+      "candidates": [
+        "The Man Who Lies",
+        "The Coffin"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Man Who Lies",
+        "The Coffin"
+      ],
+      "years": [
+        1968,
+        2008
+      ]
+    },
+    {
+      "source_id": "73ea1796090a11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Mugguru Maratilu",
+        "Summertree"
+      ],
+      "candidates": [
+        "Mugguru Maratilu",
+        "Summertree"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Summertree",
+        "Mugguru Maratilu"
+      ],
+      "years": [
+        1971,
+        1946
+      ]
+    },
+    {
+      "source_id": "fe41160a08cd11ebbd94ac1f6bf848b6",
+      "question_titles": [
+        "A Man Has Been Stolen",
+        "Autobiography Of A Princess"
+      ],
+      "candidates": [
+        "A Man Has Been Stolen",
+        "Autobiography Of A Princess"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "A Man Has Been Stolen",
+        "Autobiography of a Princess"
+      ],
+      "years": [
+        1934,
+        1975
+      ]
+    },
+    {
+      "source_id": "d91ae983096511ebbdafac1f6bf848b6",
+      "question_titles": [
+        "Hard Feelings (Film)",
+        "Stallion Road"
+      ],
+      "candidates": [
+        "Stallion Road",
+        "Hard Feelings (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Hard Feelings (film)",
+        "Stallion Road"
+      ],
+      "years": [
+        1982,
+        1947
+      ]
+    },
+    {
+      "source_id": "84c5d3c608ee11ebbda8ac1f6bf848b6",
+      "question_titles": [
+        "Mamma Ebe",
+        "Live Feed"
+      ],
+      "candidates": [
+        "Mamma Ebe",
+        "Live Feed"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Mamma Ebe",
+        "Live Feed"
+      ],
+      "years": [
+        1985,
+        2006
+      ]
+    },
+    {
+      "source_id": "2c6fe39c095c11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Donogoo Tonka",
+        "Chander Pahar (Film)"
+      ],
+      "candidates": [
+        "Donogoo Tonka",
+        "Chander Pahar (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Donogoo Tonka",
+        "Chander Pahar (film)"
+      ],
+      "years": [
+        1936,
+        2013
+      ]
+    },
+    {
+      "source_id": "d788b23b08f111ebbdaaac1f6bf848b6",
+      "question_titles": [
+        "Mondo Keyhole",
+        "Numbered Men"
+      ],
+      "candidates": [
+        "Numbered Men",
+        "Mondo Keyhole"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Mondo Keyhole",
+        "Numbered Men"
+      ],
+      "years": [
+        1966,
+        1930
+      ]
+    },
+    {
+      "source_id": "b86a7778086b11ebbd60ac1f6bf848b6",
+      "question_titles": [
+        "Cuatro P\u00edcaros Bomberos",
+        "Cartoonists - Foot Soldiers Of Democracy"
+      ],
+      "candidates": [
+        "Cuatro P\u00edcaros Bomberos",
+        "Cartoonists - Foot Soldiers Of Democracy"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Cuatro p\u00edcaros bomberos",
+        "Cartoonists - Foot Soldiers of Democracy"
+      ],
+      "years": [
+        1979,
+        2014
+      ]
+    },
+    {
+      "source_id": "da01dffd085c11ebbd5cac1f6bf848b6",
+      "question_titles": [
+        "The Temptation Of St. Tony",
+        "In Our Village"
+      ],
+      "candidates": [
+        "In Our Village",
+        "The Temptation Of St. Tony"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Temptation of St. Tony",
+        "In Our Village"
+      ],
+      "years": [
+        2009,
+        1951
+      ]
+    },
+    {
+      "source_id": "a36b8bab090811ebbdadac1f6bf848b6",
+      "question_titles": [
+        "Twisted Nerve",
+        "Innocent Lies"
+      ],
+      "candidates": [
+        "Innocent Lies",
+        "Twisted Nerve"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Twisted Nerve",
+        "Innocent Lies"
+      ],
+      "years": [
+        1968,
+        1995
+      ]
+    },
+    {
+      "source_id": "4a6badac088e11ebbd70ac1f6bf848b6",
+      "question_titles": [
+        "Maid's Night Out",
+        "Forty Deuce"
+      ],
+      "candidates": [
+        "Forty Deuce",
+        "Maid's Night Out"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Forty Deuce",
+        "Maid's Night Out"
+      ],
+      "years": [
+        1982,
+        1938
+      ]
+    },
+    {
+      "source_id": "b5ee9141097f11ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Waikiki Wedding",
+        "Bus Riley'S Back In Town"
+      ],
+      "candidates": [
+        "Waikiki Wedding",
+        "Bus Riley'S Back In Town"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Waikiki Wedding",
+        "Bus Riley's Back in Town"
+      ],
+      "years": [
+        1937,
+        1965
+      ]
+    },
+    {
+      "source_id": "3b843ef2085811ebbd5aac1f6bf848b6",
+      "question_titles": [
+        "Crimen Ferpecto",
+        "Oktyabryukhov And Dekabryukhov"
+      ],
+      "candidates": [
+        "Crimen Ferpecto",
+        "Oktyabryukhov And Dekabryukhov"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Crimen Ferpecto",
+        "Oktyabryukhov and Dekabryukhov"
+      ],
+      "years": [
+        2004,
+        1928
+      ]
+    },
+    {
+      "source_id": "ae43aaff095a11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Verdict Of The Sea",
+        "Saving Star Wars"
+      ],
+      "candidates": [
+        "Verdict Of The Sea",
+        "Saving Star Wars"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Verdict of the Sea",
+        "Saving Star Wars"
+      ],
+      "years": [
+        1932,
+        2004
+      ]
+    },
+    {
+      "source_id": "2fbcc07308fc11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "The Crimson Flash",
+        "Fort Du Fou"
+      ],
+      "candidates": [
+        "Fort Du Fou",
+        "The Crimson Flash"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "The Crimson Flash",
+        "Fort du Fou"
+      ],
+      "years": [
+        1927,
+        1963
+      ]
+    },
+    {
+      "source_id": "01a4846a090911ebbdadac1f6bf848b6",
+      "question_titles": [
+        "A Game Without Rules",
+        "Aces: Iron Eagle Iii"
+      ],
+      "candidates": [
+        "A Game Without Rules",
+        "Aces: Iron Eagle Iii"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "A Game without Rules",
+        "Aces: Iron Eagle III"
+      ],
+      "years": [
+        1967,
+        1992
+      ]
+    },
+    {
+      "source_id": "7b7420e4089811ebbd77ac1f6bf848b6",
+      "question_titles": [
+        "The Philly Kid",
+        "The Nasty Girl"
+      ],
+      "candidates": [
+        "The Nasty Girl",
+        "The Philly Kid"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Philly Kid",
+        "The Nasty Girl"
+      ],
+      "years": [
+        2012,
+        1990
+      ]
+    },
+    {
+      "source_id": "ded12dcf098211ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "The Wallop",
+        "Beshkempir"
+      ],
+      "candidates": [
+        "The Wallop",
+        "Beshkempir"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Wallop",
+        "Beshkempir"
+      ],
+      "years": [
+        1921,
+        1998
+      ]
+    },
+    {
+      "source_id": "6f35e01e08fa11ebbdacac1f6bf848b6",
+      "question_titles": [
+        "The Lion Roars",
+        "Lucky Boy"
+      ],
+      "candidates": [
+        "Lucky Boy",
+        "The Lion Roars"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Lion Roars",
+        "Lucky Boy"
+      ],
+      "years": [
+        2002,
+        1929
+      ]
+    },
+    {
+      "source_id": "94aa9096089711ebbd77ac1f6bf848b6",
+      "question_titles": [
+        "Une Nuit Agit\u00e9e",
+        "Phantom Of Death"
+      ],
+      "candidates": [
+        "Phantom Of Death",
+        "Une Nuit Agit\u00e9e"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Une nuit agit\u00e9e",
+        "Phantom of Death"
+      ],
+      "years": [
+        1912,
+        1988
+      ]
+    },
+    {
+      "source_id": "6aeb80ae089b11ebbd78ac1f6bf848b6",
+      "question_titles": [
+        "The Shopworn Angel",
+        "The Concorde ... Airport '79"
+      ],
+      "candidates": [
+        "The Shopworn Angel",
+        "The Concorde ... Airport '79"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Shopworn Angel",
+        "The Concorde ... Airport '79"
+      ],
+      "years": [
+        1938,
+        1979
+      ]
+    },
+    {
+      "source_id": "ccaaa88a08e211ebbda4ac1f6bf848b6",
+      "question_titles": [
+        "The Restless Breed",
+        "Born Bad"
+      ],
+      "candidates": [
+        "Born Bad",
+        "The Restless Breed"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "The Restless Breed",
+        "Born Bad"
+      ],
+      "years": [
+        1957,
+        2011
+      ]
+    },
+    {
+      "source_id": "e6808b0108a911ebbd80ac1f6bf848b6",
+      "question_titles": [
+        "The Bloody Exorcism Of Coffin Joe",
+        "Again Kasargod Khader Bhai"
+      ],
+      "candidates": [
+        "The Bloody Exorcism Of Coffin Joe",
+        "Again Kasargod Khader Bhai"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Bloody Exorcism of Coffin Joe",
+        "Again Kasargod Khader Bhai"
+      ],
+      "years": [
+        1974,
+        2010
+      ]
+    },
+    {
+      "source_id": "d7b172a6093711ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Illalu",
+        "Flame Top"
+      ],
+      "candidates": [
+        "Flame Top",
+        "Illalu"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Flame Top",
+        "Illalu"
+      ],
+      "years": [
+        1980,
+        1940
+      ]
+    },
+    {
+      "source_id": "16155f2108b011ebbd84ac1f6bf848b6",
+      "question_titles": [
+        "Isle Of Missing Men",
+        "The Husband (Film)"
+      ],
+      "candidates": [
+        "Isle Of Missing Men",
+        "The Husband (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Isle of Missing Men",
+        "The Husband (film)"
+      ],
+      "years": [
+        1942,
+        2013
+      ]
+    },
+    {
+      "source_id": "f51af6d4097911ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Tripfall",
+        "Hanuman Vijay"
+      ],
+      "candidates": [
+        "Hanuman Vijay",
+        "Tripfall"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Tripfall",
+        "Hanuman Vijay"
+      ],
+      "years": [
+        2000,
+        1974
+      ]
+    },
+    {
+      "source_id": "cc1e2a0f095211ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Faithfully Yours",
+        "Cow (Film)"
+      ],
+      "candidates": [
+        "Faithfully Yours",
+        "Cow (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Faithfully Yours",
+        "Cow (film)"
+      ],
+      "years": [
+        1988,
+        2009
+      ]
+    },
+    {
+      "source_id": "0522831e08d511ebbd98ac1f6bf848b6",
+      "question_titles": [
+        "Maujaan Dubai Diyaan",
+        "45365"
+      ],
+      "candidates": [
+        "45365",
+        "Maujaan Dubai Diyaan"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Maujaan Dubai Diyaan",
+        "45365"
+      ],
+      "years": [
+        1985,
+        2009
+      ]
+    },
+    {
+      "source_id": "7de789b6094111ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Hungover Games",
+        "High Season For Spies"
+      ],
+      "candidates": [
+        "High Season For Spies",
+        "The Hungover Games"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Hungover Games",
+        "High Season for Spies"
+      ],
+      "years": [
+        2014,
+        1966
+      ]
+    },
+    {
+      "source_id": "c30999d208cc11ebbd93ac1f6bf848b6",
+      "question_titles": [
+        "Sunstroke At The Beach Resort",
+        "Just In Time (Film)"
+      ],
+      "candidates": [
+        "Sunstroke At The Beach Resort",
+        "Just In Time (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Sunstroke at the Beach Resort",
+        "Just in Time (film)"
+      ],
+      "years": [
+        1973,
+        1997
+      ]
+    },
+    {
+      "source_id": "6679c91208ef11ebbda8ac1f6bf848b6",
+      "question_titles": [
+        "The Man At Six",
+        "Late Marriage"
+      ],
+      "candidates": [
+        "The Man At Six",
+        "Late Marriage"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Man at Six",
+        "Late Marriage"
+      ],
+      "years": [
+        1931,
+        2001
+      ]
+    },
+    {
+      "source_id": "b86d1f35094c11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Young Distance",
+        "The Third Day"
+      ],
+      "candidates": [
+        "The Third Day",
+        "Young Distance"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Young Distance",
+        "The Third Day"
+      ],
+      "years": [
+        1988,
+        1965
+      ]
+    },
+    {
+      "source_id": "b3b13c05097a11ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "El Mundo De Los Aviones",
+        "The Paper Store"
+      ],
+      "candidates": [
+        "El Mundo De Los Aviones",
+        "The Paper Store"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "El Mundo de los Aviones",
+        "The Paper Store"
+      ],
+      "years": [
+        1969,
+        2016
+      ]
+    },
+    {
+      "source_id": "c9b336be08cf11ebbd95ac1f6bf848b6",
+      "question_titles": [
+        "Caltiki \u2013 The Immortal Monster",
+        "The Shattered Illusion"
+      ],
+      "candidates": [
+        "Caltiki \u2013 The Immortal Monster",
+        "The Shattered Illusion"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Caltiki \u2013 The Immortal Monster",
+        "The Shattered Illusion"
+      ],
+      "years": [
+        1959,
+        1928
+      ]
+    },
+    {
+      "source_id": "d619c125092a11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "La Muchacha Del Cuerpo De Oro",
+        "Say It In Russian"
+      ],
+      "candidates": [
+        "Say It In Russian",
+        "La Muchacha Del Cuerpo De Oro"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "La Muchacha del cuerpo de oro",
+        "Say It in Russian"
+      ],
+      "years": [
+        1967,
+        2007
+      ]
+    },
+    {
+      "source_id": "c17069ac093a11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Traveling Executioner",
+        "The Station Agent"
+      ],
+      "candidates": [
+        "The Traveling Executioner",
+        "The Station Agent"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Traveling Executioner",
+        "The Station Agent"
+      ],
+      "years": [
+        1970,
+        2003
+      ]
+    },
+    {
+      "source_id": "a01b7bfc08a911ebbd80ac1f6bf848b6",
+      "question_titles": [
+        "S. S. D.",
+        "The Renegade Ranger"
+      ],
+      "candidates": [
+        "The Renegade Ranger",
+        "S. S. D."
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "S. S. D.",
+        "The Renegade Ranger"
+      ],
+      "years": [
+        2008,
+        1938
+      ]
+    },
+    {
+      "source_id": "4c4d9a8d088611ebbd6dac1f6bf848b6",
+      "question_titles": [
+        "White: Melody Of Death",
+        "The National Health (Film)"
+      ],
+      "candidates": [
+        "White: Melody Of Death",
+        "The National Health (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "White: Melody of Death",
+        "The National Health (film)"
+      ],
+      "years": [
+        2011,
+        1973
+      ]
+    },
+    {
+      "source_id": "a9a22c5508fb11ebbdacac1f6bf848b6",
+      "question_titles": [
+        "The Long Shadow (Film)",
+        "Kawela"
+      ],
+      "candidates": [
+        "Kawela",
+        "The Long Shadow (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "The Long Shadow (film)",
+        "Kawela"
+      ],
+      "years": [
+        1961,
+        2017
+      ]
+    },
+    {
+      "source_id": "3ad492a2088211ebbd6dac1f6bf848b6",
+      "question_titles": [
+        "Assembly Rowdy",
+        "White Feather (Film)"
+      ],
+      "candidates": [
+        "Assembly Rowdy",
+        "White Feather (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Assembly Rowdy",
+        "White Feather (film)"
+      ],
+      "years": [
+        1991,
+        1955
+      ]
+    },
+    {
+      "source_id": "3827a137085b11ebbd5cac1f6bf848b6",
+      "question_titles": [
+        "The Navy Way",
+        "Manushulu Marali"
+      ],
+      "candidates": [
+        "The Navy Way",
+        "Manushulu Marali"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Navy Way",
+        "Manushulu Marali"
+      ],
+      "years": [
+        1944,
+        1969
+      ]
+    },
+    {
+      "source_id": "169ec24e098211ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Timber Fury",
+        "The Raspberry Reich"
+      ],
+      "candidates": [
+        "The Raspberry Reich",
+        "Timber Fury"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "The Raspberry Reich",
+        "Timber Fury"
+      ],
+      "years": [
+        2004,
+        1950
+      ]
+    },
+    {
+      "source_id": "1c4801ba095a11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Aaryankavu Kollasangam",
+        "4th Period Mystery"
+      ],
+      "candidates": [
+        "Aaryankavu Kollasangam",
+        "4th Period Mystery"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "4th Period Mystery",
+        "Aaryankavu Kollasangam"
+      ],
+      "years": [
+        2009,
+        1969
+      ]
+    },
+    {
+      "source_id": "cf6a1332096711ebbdafac1f6bf848b6",
+      "question_titles": [
+        "Pro Pen\u00edze",
+        "The Guv'Nor (Film)"
+      ],
+      "candidates": [
+        "Pro Pen\u00edze",
+        "The Guv'Nor (Film)"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Pro pen\u00edze",
+        "The Guv'nor (film)"
+      ],
+      "years": [
+        1912,
+        1935
+      ]
+    },
+    {
+      "source_id": "201c5c5808d511ebbd98ac1f6bf848b6",
+      "question_titles": [
+        "Husmandst\u00f8sen",
+        "Desert Blues"
+      ],
+      "candidates": [
+        "Desert Blues",
+        "Husmandst\u00f8sen"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Desert Blues",
+        "Husmandst\u00f8sen"
+      ],
+      "years": [
+        2006,
+        1952
+      ]
+    },
+    {
+      "source_id": "95dba17108a511ebbd7dac1f6bf848b6",
+      "question_titles": [
+        "Free China: The Courage To Believe",
+        "The Rebel Set"
+      ],
+      "candidates": [
+        "Free China: The Courage To Believe",
+        "The Rebel Set"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Free China: The Courage to Believe",
+        "The Rebel Set"
+      ],
+      "years": [
+        2012,
+        1959
+      ]
+    },
+    {
+      "source_id": "fe845195094d11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Quest For The Mighty Sword",
+        "Clarissa (Film)"
+      ],
+      "candidates": [
+        "Quest For The Mighty Sword",
+        "Clarissa (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Quest for the Mighty Sword",
+        "Clarissa (film)"
+      ],
+      "years": [
+        1990,
+        1941
+      ]
+    },
+    {
+      "source_id": "0afdc5bd096011ebbdafac1f6bf848b6",
+      "question_titles": [
+        "Stolen Love (Film)",
+        "Getting Gilliam"
+      ],
+      "candidates": [
+        "Getting Gilliam",
+        "Stolen Love (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Stolen Love (film)",
+        "Getting Gilliam"
+      ],
+      "years": [
+        1928,
+        2005
+      ]
+    },
+    {
+      "source_id": "6615512c08d011ebbd95ac1f6bf848b6",
+      "question_titles": [
+        "Pardon Mon Affaire",
+        "Mission: Impossible \u2013 Rogue Nation"
+      ],
+      "candidates": [
+        "Pardon Mon Affaire",
+        "Mission: Impossible \u2013 Rogue Nation"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Pardon Mon Affaire",
+        "Mission: Impossible \u2013 Rogue Nation"
+      ],
+      "years": [
+        1976,
+        2015
+      ]
+    },
+    {
+      "source_id": "41a6fe2f096311ebbdafac1f6bf848b6",
+      "question_titles": [
+        "Town Without Pity",
+        "Dragon Trap"
+      ],
+      "candidates": [
+        "Town Without Pity",
+        "Dragon Trap"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Town Without Pity",
+        "Dragon Trap"
+      ],
+      "years": [
+        1961,
+        2010
+      ]
+    },
+    {
+      "source_id": "6c61338b086811ebbd5eac1f6bf848b6",
+      "question_titles": [
+        "Seven Miles From Alcatraz",
+        "Vino Veritas"
+      ],
+      "candidates": [
+        "Seven Miles From Alcatraz",
+        "Vino Veritas"
+      ],
+      "operators": [
+        "first",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Seven Miles from Alcatraz",
+        "Vino Veritas"
+      ],
+      "years": [
+        1942,
+        2013
+      ]
+    },
+    {
+      "source_id": "7b3492db091511ebbdadac1f6bf848b6",
+      "question_titles": [
+        "La Route Du Bagne",
+        "Adima Changala"
+      ],
+      "candidates": [
+        "La Route Du Bagne",
+        "Adima Changala"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "La route du bagne",
+        "Adima Changala"
+      ],
+      "years": [
+        1945,
+        1981
+      ]
+    },
+    {
+      "source_id": "c13e299b086511ebbd5eac1f6bf848b6",
+      "question_titles": [
+        "Son Of Frankenstein",
+        "Severance (Film)"
+      ],
+      "candidates": [
+        "Son Of Frankenstein",
+        "Severance (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Son of Frankenstein",
+        "Severance (film)"
+      ],
+      "years": [
+        1939,
+        2006
+      ]
+    },
+    {
+      "source_id": "4c8c2a9a094811ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "The Gambling Terror",
+        "A History Of The Blue Movie"
+      ],
+      "candidates": [
+        "The Gambling Terror",
+        "A History Of The Blue Movie"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Gambling Terror",
+        "A History of the Blue Movie"
+      ],
+      "years": [
+        1937,
+        1970
+      ]
+    },
+    {
+      "source_id": "e0906daa098011ebbdb0ac1f6bf848b6",
+      "question_titles": [
+        "Son Contento",
+        "Tadbir"
+      ],
+      "candidates": [
+        "Tadbir",
+        "Son Contento"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Son contento",
+        "Tadbir"
+      ],
+      "years": [
+        1983,
+        1945
+      ]
+    },
+    {
+      "source_id": "9ebdc2c4090a11ebbdadac1f6bf848b6",
+      "question_titles": [
+        "The Notorious Landlady",
+        "Khamosh Pani"
+      ],
+      "candidates": [
+        "The Notorious Landlady",
+        "Khamosh Pani"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "The Notorious Landlady",
+        "Khamosh Pani"
+      ],
+      "years": [
+        1962,
+        2003
+      ]
+    },
+    {
+      "source_id": "c5f6d234092311ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Suicide Room",
+        "Los D\u00edas calientes"
+      ],
+      "candidates": [
+        "Los D\u00edas Calientes",
+        "Suicide Room"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Los D\u00edas calientes",
+        "Suicide Room"
+      ],
+      "years": [
+        1966,
+        2011
+      ]
+    },
+    {
+      "source_id": "76593581084e11ebbd56ac1f6bf848b6",
+      "question_titles": [
+        "Den Hemmelighetsfulle Leiligheten",
+        "Cameraman Gangatho Rambabu"
+      ],
+      "candidates": [
+        "Cameraman Gangatho Rambabu",
+        "Den Hemmelighetsfulle Leiligheten"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Den hemmelighetsfulle leiligheten",
+        "Cameraman Gangatho Rambabu"
+      ],
+      "years": [
+        1948,
+        2012
+      ]
+    },
+    {
+      "source_id": "f4eeac7708a911ebbd80ac1f6bf848b6",
+      "question_titles": [
+        "Lake Placid Serenade",
+        "Odd Couple (Film)"
+      ],
+      "candidates": [
+        "Lake Placid Serenade",
+        "Odd Couple (Film)"
+      ],
+      "operators": [
+        "earlier",
+        "more recently"
+      ],
+      "evidence_titles": [
+        "Lake Placid Serenade",
+        "Odd Couple (film)"
+      ],
+      "years": [
+        1944,
+        1979
+      ]
+    },
+    {
+      "source_id": "9799b085091e11ebbdaeac1f6bf848b6",
+      "question_titles": [
+        "Dei Svarte Hestane (Film)",
+        "No One Can Achieve Perfection"
+      ],
+      "candidates": [
+        "No One Can Achieve Perfection",
+        "Dei Svarte Hestane (Film)"
+      ],
+      "operators": [
+        "more recently",
+        "first"
+      ],
+      "evidence_titles": [
+        "Dei svarte hestane (film)",
+        "No One Can Achieve Perfection"
+      ],
+      "years": [
+        1951,
+        2008
+      ]
+    }
+  ],
+  "excluded_ids": [
+    "ef23bae208a011ebbd78ac1f6bf848b6",
+    "2aa22e8308f111ebbda8ac1f6bf848b6",
+    "37c9cbec094b11ebbdaeac1f6bf848b6",
+    "018c409408cb11ebbd92ac1f6bf848b6",
+    "1f5ea935087a11ebbd67ac1f6bf848b6"
+  ],
+  "inherited_2b_candidate_keys": [
+    [
+      "905d8a2b0ab679c0c58f0da4bbbb15fa00a395a22bcb62b0a160a5f4baa25b8b",
+      "f4398919018a1d5960b3646b207e229c3e6d8e7f36321e75e7287e11e75c6696"
+    ],
+    [
+      "627676aa9b50c5ac62973570d6c0e85e292a092161605e8be8de230cc0d91d0b",
+      "a1bc417a14c9954d771b20b900e63cc83617a143daefb262645265db8c37b135"
+    ],
+    [
+      "552a96c591aae3a0d5ba7804ac5d39260c9684e55f148dffb4a2e6e45c4126b5",
+      "755c15013ecd3515e8ac125512c67ec7d5fb0677f8258dce1b842bde979f7812"
+    ],
+    [
+      "ec33a0917d39934f8641d28a3f28469614afb3b4ba676616425c9dacd77fff96",
+      "f810f5ba18e3d55090a4e195b9cb2693a20f5c4c1148fa1a69376e72894516a5"
+    ],
+    [
+      "45a9b6ae38d23f5b5b0585584063871d145dc45d34db2514e7ed799ef5eb139f",
+      "f7b9fc5d7dddb848b3a9ce8d19460abf5f76bfc8f456d164f930bccaf7ee0bb8"
+    ],
+    [
+      "1675dabfcad5a0c59ab5f387d802f645059db24bf96ca4d56d2a78253e259434",
+      "7112f0ad5f6c57dec679288a445588f09c4bb58d8a722981b2d2d2b08e58be61"
+    ],
+    [
+      "73681a4d5294a18832faa5d4a0f88a6c861785663ed4ddd94f591dba666679f2",
+      "ad22cacc20d9b1847aa5386490a9cbf8e6501d205027d52764358c05155cf6fd"
+    ],
+    [
+      "b360baff3111068840f79ef862c15e5c2f8b1e1b8ce46bf58e9bc93fcb3ad917",
+      "e29e635f0e10e5a95b0f40fc11d6a80e9feea40ea6627237950ed7361e3dcf42"
+    ],
+    [
+      "34d3c0f77fe43a02416251c075081a6a3bfa7dd53eda99f715564e86150e34c9",
+      "99318d889ce2d6fcf5b7bc27c75039b038103f0664d69d0ac73bea56dc7dde26"
+    ],
+    [
+      "89ec780731f3fdef916a4f039e9ac6ac55f4a8022e1de383fd0f576f98fe5c2a",
+      "e9851442170a490c10fc88888b6c2d72ef7a907ac69b3c0230568c061afe5539"
+    ],
+    [
+      "531932e69ae0e0eae481ca00b78532c558f415ac61f7666e91a35726b33caff3",
+      "b3d13553aea0e55825ffb34afb8bca310718c12255ca2f0ae6fcb07e77b018fa"
+    ],
+    [
+      "0d9313b6167303d0e5fb75dba9807c5e38dd277e3b9839232fd5320104e8b341",
+      "c564575e5a62972f0d4705af1705c85bc4c732176a577dd14181dc20fb485f43"
+    ],
+    [
+      "2fa732d3d9d67dcfa7fdf20cfa9fb9e6cdc8f12dbd3a7ff4f5ba43bd55f4b1df",
+      "ad2aa50634c46fa19029ae4f5c23d1a0678520af2d97c7618e24e43da17c8ef1"
+    ],
+    [
+      "583fb8cfda10ae454fbf4eda679c6c31e93dd55e788592aa50b4e510d095b6a1",
+      "8ef7879878575b778e29956cbb0f2691cd4816d1adedfab5f2d0c107f93d9588"
+    ],
+    [
+      "7189abfed9cfb06352c5217eda0ef63ffc6d82a50b3f1f27a1837283942e9bb6",
+      "d4a22c57d312c7800224e8d2926f44d33e519d00dafdbf3be334e7261e3dcc57"
+    ],
+    [
+      "4572e0e4aac8d322ea0428e9bc196b87b47814ebc3550f2266af8c7804a13f17",
+      "753b5106466ef4c04a3b94fa6f7fc7d73b8804d1abe75356bc19592f96cd028d"
+    ],
+    [
+      "257584e8c2f0cdbed70f848db33197af231789c0fb5939116d1757c2146418b0",
+      "a0457f0b50d568c89d2ea6ebb77efb5ec6293de5e01d4c6b1a1365fed048c266"
+    ],
+    [
+      "57e953a2f36ed90fdc3dc526a518f489624245e78fe11e4bf23fe2107419fcd7",
+      "f00149a1e1479d974862a85a94eaf744b6ae123f9bc128f56ad9ad3c7fd61b19"
+    ],
+    [
+      "9659cf2a34c131746d76744b0e2556a1a3446fe3c646d37d450b1093af22c657",
+      "ec3b5c8a8e1947900ae7e230dbbb62ad8764147073d4ef7d4a5a3ec097d70ffb"
+    ],
+    [
+      "0bf0cd77781f2b6341102aa2cfba9a45a206403ae0dcb8bd80022d3324d18e11",
+      "90a06efe93ef7149a937ce019bb2b6b90f3273fcbf21612ae501f8264e4981ba"
+    ]
+  ],
+  "inherited_2b_table_sha256": "a0718c018ffc3d9b15a3aead20d3f5d3e130d364687d75b898a5f835a68d0e74",
+  "input_sha256": "224a7dae1eaa21a4897bf0b5b3c2a912cd5a9582a5f0ce7e983b026ee71d0c74",
+  "gold_sha256": "6782f720c79938e8343fe954f711952bca484030abe41f6bd574e65cb73b5784",
+  "benchmark_version": "16852fde9d85cba158cf7e6517e7a3f9415a28c0",
+  "benchmark_sha256": {
+    "train.json": "b3fddb4d5bb42cd797919cad67616545be51b24740e0a7dabdae7bf76b8f7bfa",
+    "dev.json": "48b9bdc69654dc580fda5f935a48b88cb89f11887587310af60d406c8d0111a6"
+  },
+  "archived_hashes": {
+    "ordered_ids.jsonl": "d6becd402aab1f901c9872d5cd7d574609a9c73f77c259a1586707df7708284e",
+    "summary.json": "74d38538ef7a074e4dc21b056b2e3f4a1fe1ab9024c6c56277de655c7c05d243",
+    "screen.json": "62aef6a89847e911805be4f546727c472450603aab04558f0f672e144d860873",
+    "lock.json": "a37d35fc91551e8f33d34083c46eeffd9afd384e430a4d9ded722671151ea8c5",
+    "ids.json": "d417d91c7c30264bfe14722ad5de122170bd8253b70edb7a74b908bc032af686"
+  }
+}

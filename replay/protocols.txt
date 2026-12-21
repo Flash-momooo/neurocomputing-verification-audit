@@ -1,0 +1,169 @@
+Anonymous guide to previous protocol decisions | retrospective documentation
+The text below is a guide to the frozen records. It is not an external registration.
+The native run protocols follow this guide. Hashes in frozen_fits.json refer to original bytes.
+
+Gemma: 20 groups in the inherited 2B fit; 128 groups for the new 9B fit and 32 development
+groups for planning. The 246 test pairs were selected in fixed order before access to resulting
+model outcomes. Two mappings, supported and contradicted groups, each with four cases per group.
+Four primary contrasts: 9B minus 2B, Sminus and D, A and B. Paired two-sided t intervals at
+98.75%; the eight Splus/Sminus means for the sign test use 99.375%. Behavior is strict text.
+
+Qwen4: independent fit on the first 32 Gemma-9B fitting groups; first four development groups.
+All 246 pairs were reused after the Gemma comparison. Four primary contrasts: predictive
+AUROC versus 0.5, and D adjusted for eight random-control responses versus zero, separately
+by mapping. Intervals at 98.75%. Behavior is the first unrestricted greedy token. The Qwen
+family is not a direct statistical test of the effect of architecture, size or precision.
+
+Continuation analysis: the plan for a time-limited supplement followed launch of the primary
+study and preceded examination of Qwen4 test outcomes. An advance throughput rule chose the
+first 128 sources. The paired difference between two benefits and the decomposition into
+unchanged/changed codes are subsequent exploratory analyses, with descriptive 95% source t
+intervals and no multiplicity adjustment. No changes to arm selection, source order or scoring.
+
+Non-target checks: each source is counted once if at least one of the two mappings loses a
+previous exact match on the given task. One-sided exact upper limits, four Gemma cells at
+98.75% or two Qwen cells at 97.5%; required upper bound at most .02 in every respective cell.
+Lowering the number of sources to 128 limits certification even in a zero-loss sample.
+
+Later descriptive checks: classify ties on the recorded native margins without changing
+any generated answer. Compare each coefficient sign separately against no edit, using 95%
+paired source intervals without multiple-testing claims. Verify gains/losses with unchanged
+first codes against stopping within the original token budget. None of these checks selects
+a new endpoint, sample or direction. The primary decision still uses Bonferroni intervals;
+the primary test table includes the original raw and Holm-adjusted p values as well.
+
+File map:
+Source selection: source_ledger.csv, material_spec.json, MATERIALS.txt and materials.py.
+Direct paired tests: gemma_primary.csv. No-edit contrasts: baseline_by_source.csv and
+baseline_summary.csv. Native ties and code changes: gemma_trials.csv, tie_transitions.csv.
+Main text Fig. 2 and paired margin table: gemma_sources.csv, hp_Splus, hp_Sminus and hp_D.
+Full behavioral table: gemma_sources.csv and qwen_sources.csv, grouped counts per edit arm.
+Fig. 3 and continuation table: continuations.jsonl, endpoint_pairs.csv and strict_sources.csv.
+Designated tasks: preservation.csv. Readout coefficients and provenance: frozen_fits.json.
+Tables for earlier studies: Supplementary material 2, with an independent numbering scheme.
+The mentions of earlier internal run labels N0 through N5 in historical plans describe
+development, source screening, model calibration, fit, development interventions and confirmation.
+
+
+Original local plan: n5_protocol.md
+# N5 | Matched-source confirmation protocol
+Local prospective plan for this follow-up only. Never relabel development results as independent.
+Choose the first 246 passing source groups in N1 order if available, else stop.
+Before unlocking, require both N0D and 32-source development integrity, zero unreadable history files,
+and four paired HP endpoints jointly planned for >=80% detection at |0.010| logits (union bound
+on miss probabilities, largest observed paired SD, Bonferroni 0.05/4, noncentral t).
+This planning scenario is not an equivalence or utility threshold. Report MDE and sample requirements
+for |0.005| as well. No empirical efficacy gate. Require projected runtime incl. 15% overhead
+within remaining budget; otherwise stop. No interim outcome analysis, dropping failures, adding
+groups, or changing the dose. Technical restart allowed only from verified complete group checkpoints
+and within the same budget.
+
+Estimand: fixed model + layer + support packages on identical sources, not parameter count.
+Frozen 2B IT L18 historical and 9B IT L20 N3 supports, respective PT SAE, original decision prefill,
+60 SM target, BF16 singleton, 2% of paired geometric-mean state norm. Both mappings, all 8 receivers.
+Prediction +/- and 8 frozen same-span controls +/- per receiver. Greedy baseline, prediction +/-
+and first random + for actual behavior. Year and title on one fixed probe per source x mapping:
+baseline and same prediction positive edit. No other directions in confirmation.
+Use the actual N4 and bridge direction arrays; never infer labels on the server.
+
+Four primary 9B-minus-2B paired source differences: Sminus and D for A and B, method as N4.
+For each, a two-sided 98.75% paired t interval for the mean using one difference per source,
+Holm and unadjusted p values also shown. Call a cross-mapping difference only when both
+Bonferroni intervals for that metric exclude zero with the same sign. Sign reversal is stronger:
+require sign-separated simultaneous intervals within both models (secondary 8 means S+/S-,
+two-sided Bonferroni family .05). Never infer from comparing significance. Estimands refer to
+HP final projection only; show native, control-adjusted effects, C, AUROC, and invalid rates
+as sensitivity results. Different fits and layers confound scale.
+
+Secondary behavior: all-row paired fixes, losses, invalid and net vs baseline and random0.
+Report absolute native baseline gap, actual positive displacement, sign and ties; categorize
+baseline errors as moved toward, unchanged, away and reached or crossed the boundary.
+Greedy verdict is the behavioral endpoint even at ties. This is a descriptive decomposition,
+not causal proof that a larger dose helps. Non-target exact string after collapsing whitespace;
+loss means any correct-to-incorrect across mappings, one-sided exact 98.75% upper bounds across
+four task-model cells; preservation only if all <=2%. No repair benefit claim based on rare events.
+If incomplete, report counts and failure only, not effect estimates.
+
+
+Original local plan: PLAN.md
+# Q4 | Matched material follow-up, not a new independent sample of sources
+
+Fixed before collecting Qwen outcomes. Question: does a predictive subspace edit
+differentiate supported from contradicted candidates beyond random, and does it
+improve actual greedy verdicts? Compare N5 descriptively on the identical rows.
+No claims about architecture/scale alone, free text repair or expert mechanisms.
+
+- Qwen4-35B-A3B official FP8, offline reference tokenizer, thinking off, user
+  message unchanged, prefill Decision:; greedy unconstrained next token. Choose
+  the singleton code pair (leading space or bare) most frequent among first
+  tokens on first 16 development prompts, both codes must be singleton distinct;
+  tie favors space. No label or response sign used. If <14/16 codes gathered,
+  stop for measurement failure. Technical tests may use these 16 only.
+- Layer index 20 of 40 after complete block, flattened residual branches at last
+  prefill token. No matched SAE; select top eight hidden coordinates by absolute
+  signed standardized supported-minus-contradicted class means (population SD
+  <1e-8 -> 1; stable index tie-break), fit first 32 N3 fit groups both mappings.
+  Score z dot beta. Edit unit beta in raw coordinates as N3 decoder convention
+  with identity dictionary, not a gradient. No tuning. Eight iid Gaussian unit
+  directions in those coordinates, seed 181226. Norm 2% of own state per prompt
+  (not N5 geometric pair). All axes frozen before evaluation.
+- Prefill prefix once, clone cache on batch dimension, finish last token with
+  20 simultaneous branches: baseline, sham, prediction +/-, 8 random +/-.
+  Require no mismatched baseline vs sham output code. Record numeric drift.
+  Free argmax over all vocabulary; actual verdict is first generated token
+  stripped of whitespace, exactly A/B else invalid. This differs from N5 short
+  generation; do not silently compare them. Log raw and FP64 final projection
+  of selected code logits, realized edits and greedy token. No non-target test.
+  Pre-test 4 N3 dev groups (including calibration). Require >=90% baseline
+  first-token validity and >=90% strict native sign agreement across all rows
+  per mapping, zero sham verdict changes, and nonzero edits. Assess numeric
+  layout by running standalone decode of the same prefix on first 16 prompts.
+  No gate on accuracy or direction. Failed tests are reported, not retuned.
+- Test size: largest multiple of 8 up to 240 or all 246 groups in fixed N5
+  order fitting 1.35 x measured warmed seconds per group, reserve 240 seconds
+  for setup/transfer and 180 for analysis; minimum 16. Fixed before any
+  Qwen test access. No replacements, interim efficacy checks or time extension.
+  Incomplete run: no test estimates. Original wall stop 1797688700 UTC epoch.
+- Per mapping: source-macro within-eight tie-aware AUROC, oriented S+ and S-
+  (prediction signed half-difference of A-B using mapping sign in the two
+  evidence strata), C=(S+ + S-)/2, D=S+ - S-, D minus 8-random mean D,
+  native sensitivity. Primary family: AUROC minus .5 and adjusted D per mapping,
+  source t 98.75% intervals, positive only if lower bound >0 on both mappings
+  per metric. Secondary unadjusted 95% source intervals; generated fixes,
+  losses and net vs baseline and random0+, both signs. Report invalids,
+  ties, exact upper any-change source bound for zero events; no inference of
+  equivalence from non-significance. No threshold for repair success. Shared
+  N5 prompts are held out from Qwen fitting, not blind across prior models.
+
+
+Original local plan: FOLLOWUP.md
+# Q4 generation supplement
+
+Declared AFTER launching the primary run, BEFORE opening any Qwen test outcomes.
+Nothing replaces the primary protocol. All results are supplementary, not
+additional independent replication. Same Qwen support, FP8 weights, 2% dose,
+prompt, mappings and fixed source order. Reproduce the twenty-branch last-token
+forward and extend four branches (base, pred+, pred-, random0+) by unconstrained
+greedy decoding until EOS or eight tokens total. Compare the first token again
+to catch replay drift. Strict code after stripping whitespace with at most a
+single trailing period or exclamation mark, matching N5. Invalid strings are
+incorrect, never removed. Actual transitions versus the same replayed baseline
+and first positive random, conditional on this interface.
+
+For N5's year and title probes, same question editing dose in absolute units
+(2% of the associated Qwen receiver's norm at the target prompt) using the
+same frozen positive prediction vector. Control and positive edit side by side,
+no working labels, greedy up to 32 tokens including EOS. Count exact matches
+after whitespace normalization, all changes, repairs and losses; report risk of
+any deterioration per source across the two mappings, one-sided exact 97.5%
+upper limits over two tasks. Require both <=2% to establish the declared bound.
+Different estimands from preservation of margins or of unrestricted abilities.
+
+Run after primary inference on the same machine with the same external hard
+deadline. Before supplementary test generation, use the first two dev groups
+to check execution, actual first-token repeatability and runtime. Zero first
+token ID differences required for the four replay arms on 32 prompts. Reserve
+300 seconds; choose largest prefix multiple of eight (minimum 16) or full 246
+fitting 1.4 times measured seconds per group, capped at primary N. Log size
+before starting. No efficacy stopping. Only analyze a complete supplement.
+All uncertainty units are source groups; no benefit claim from zero events.
